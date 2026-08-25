@@ -1,0 +1,1059 @@
+[
+  {
+    "url": "https://exhibitors.figlobal.com/fii26/",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<!DOCTYPE html>\n<html>\n<head>\n    <meta name=\"viewport\" content=\"width=device-width, height=device-height, initial-scale=1.0\">\n\n\t<title>Fi India 2026 Exhibitor List</title>\n\n\t<meta name=\"description\" content=\"Fi India 2026\" />\n\n<!-- Homepage 2379 head_scripts_fie24.inc -->\r\n\r\n<script>\r\n  window.dataLayer = window.dataLayer || [];\r\n  if (typeof(Storage) !== \"undefined\") {\r\n    var email = localStorage.getItem(\"EMAIL\");\r\n    if (email) dataLayer.push({ \"user_email\": email });\r\n  }\r\n  var m_docuSiteId = 47;\r\n</script>\r\n\r\n<script type=\"text/javascript\" src=\"/js/javascript.js\"></script>\r\n\r\n\r\n\r\n<style type=\"text/css\">@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/math/400/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203"
+  },
+  {
+    "url": "https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript; charset=UTF-8",
+    "response_body_sample": "/*! jQuery v1.12.0 | (c) jQuery Foundation | jquery.org/license */\n!function(a,b){\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=a.document?b(a,!0):function(a){if(!a.document)throw new Error(\"jQuery requires a window with a document\");return b(a)}:b(a)}(\"undefined\"!=typeof window?window:this,function(a,b){var c=[],d=a.document,e=c.slice,f=c.concat,g=c.push,h=c.indexOf,i={},j=i.toString,k=i.hasOwnProperty,l={},m=\"1.12.0\",n=function(a,b){return new n.fn.init(a,b)},o=/^[\\s\\uFEFF\\xA0]+|[\\s\\uFEFF\\xA0]+$/g,p=/^-ms-/,q=/-([\\da-z])/gi,r=function(a,b){return b.toUpperCase()};n.fn=n.prototype={jquery:m,constructor:n,selector:\"\",length:0,toArray:function(){return e.call(this)},get:function(a){return null!=a?0>a?this[a+this.length]:this[a]:e.call(this)},pushStack:function(a){var b=n.merge(this.constructor(),a);return b.prevObject=this,b.context=this.context,b},each:function(a){return n.each(this,a)},map:function(a){return this.pushStack(n.map(this,function(b,c){return a.ca"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/css/informa_corporate.css",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/css",
+    "response_body_sample": ".informa-bar {\r\n    background: #525a5c;\r\n    border-bottom: 1px solid #a5acaf;\r\n    position: relative;\r\n    z-index: 9999;\r\n}\r\n\r\n#iribbon-title {\r\n    background: url(/47/homepage/00/11/28/img/informa_white_double2.png) no-repeat center top;\r\n    background-size: 100% auto;\r\n    border: none;\r\n    border-radius: 0;\r\n    box-shadow: none;\r\n    cursor: pointer;\r\n    display: inline-block;\r\n    height: 16px;\r\n    transition: none;\r\n    width: 92px;\r\n    text-indent: -999em;\r\n    margin: 10px 0 8px 0;\r\n    position: relative;\r\n    top: -2px;\r\n}\r\n\r\n@media not all,not all {\r\n    #iribbon-title {\r\n        background: rgba(0,0,0,0) url(/47/homepage/00/11/28/img/iribbon-logo@2x.png) repeat 0 0/92px 34px;\r\n    }\r\n}\r\n\r\n#iribbon-title.active {\r\n    background-position: center bottom;\r\n    top: 10px;\r\n}\r\n\r\n#iribbon-detail {\r\n    margin: 0 auto;\r\n    max-width: 1180px;\r\n    overflow: hidden;\r\n    padding: 34px 15px 2em 15px;\r\n    transition: max-height 0.8s ease;\r\n}\r\n\r\n#iribbon-detail p {\r\n    mar"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/build17/css/stylesIN.css?v=20251126f",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/css",
+    "response_body_sample": "/*$secondary-color: #4c2432;*/\r\n.wrapper-centered {\r\n  max-width: 1229px;\r\n  margin: 0 auto; }\r\n\r\n.row {\r\n  margin: 0 0 15px 0;\r\n  box-sizing: border-box;\r\n  position: relative; }\r\n  .row:after {\r\n    content: \"\";\r\n    display: table;\r\n    clear: both;\r\n    height: 0;\r\n    overflow: hidden; }\r\n  @media (min-width: 1284px) {\r\n    .row {\r\n      margin: 0 -20px 15px -20px;\r\n      padding: 0; } }\r\n  @media (min-width: 768px) {\r\n    .row .row {\r\n      margin: 0 -15px 15px -15px; } }\r\n\r\n.span1 {\r\n  width: 100%;\r\n  box-sizing: border-box;\r\n  padding: 0 20px;\r\n  margin-bottom: 15px; }\r\n  @media (min-width: 768px) {\r\n    .span1 {\r\n      float: left;\r\n      width: 8.33333%; } }\r\n  @media (min-width: 768px) {\r\n    .span1 {\r\n      margin-bottom: 0; } }\r\n\r\n.span2 {\r\n  width: 100%;\r\n  box-sizing: border-box;\r\n  padding: 0 20px;\r\n  margin-bottom: 15px; }\r\n  @media (min-width: 768px) {\r\n    .span2 {\r\n      float: left;\r\n      width: 16.66667%; } }\r\n  @media (min-width: 768px) {\r\n    .span2 {\r\n      ma"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/js/2024/exh-interface.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript",
+    "response_body_sample": "import { mobMenu } from './modules/mob-menu.js';\nimport { expandMobSections } from './modules/expand-mob-sections.js';\n\nmobMenu();\nexpandMobSections();\n"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/css/exh-filters-24.css",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/css",
+    "response_body_sample": ".exhibitor-listing-external .facet {\r\n  border-bottom: 1px solid var(--line-color);\r\n  padding: 0;\r\n  margin-top: 0;\r\n}\r\n.exhibitor-listing-external .facet h3 {\r\n  --st-color: var(--text-lighter);\r\n  --st-size: 16px;\r\n  --st-line: 19px;\r\n  font-weight: 600;\r\n  font-size: var(--st-size);\r\n  line-height: var(--st-line);\r\n  letter-spacing: 1px;\r\n  color: var(--st-color);\r\n  border: 0;\r\n  padding-top: 9px;\r\n  padding-bottom: 10px;\r\n  margin-top: 0;\r\n  margin-bottom: 0;\r\n}\r\n.exhibitor-listing-external .facet h3[data-component=Toggle] {\r\n  position: relative;\r\n  cursor: pointer;\r\n  padding-top: 12px;\r\n  padding-bottom: 12px;\r\n  padding-right: 30px;\r\n  transition: color 0.3s ease-in-out;\r\n}\r\n.exhibitor-listing-external .facet h3[data-component=Toggle]:after {\r\n  content: \"\";\r\n  display: inline-block;\r\n  width: 8px;\r\n  height: 8px;\r\n  margin-left: 4px;\r\n  border: solid var(--filter-toggle-arrow);\r\n  border-width: 0 2px 2px 0;\r\n  transform: rotate(45deg);\r\n  position: absolute;\r\n  right: 8px;\r\n"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/build17/css/exh-list-external.css?v=190722a",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/css",
+    "response_body_sample": "body {\r\n\tpadding-top: 45px;\r\n}\r\n\r\nbody, h1, h2, h3, h4, h5, p, input {\r\n\tfont-family: Montserrat, sans-serif;\r\n}\r\n#global-navigation {\r\n\tcontent: 'true';\r\n}\r\n\r\n#global-navigation {\r\n\tposition: fixed;\r\n\ttop: 0px;\r\n\tborder: 0px;\r\n\twidth: 100%;\r\n\toverflow: hidden;\r\n\tz-index: 999;\r\n\theight: auto;\r\n}\r\n\r\n.mobile__navbar {\r\n\tdisplay: block;\r\n\theight: 45px;\r\n\tbackground: #472835;\r\n}\r\n\r\n.mobile__back:before {\r\n\tfont-family: FontAwesome;\r\n\tcontent: \"\\f104\";\r\n\tfont-size: 22px;\r\n}\r\n\r\n.mobile__back {\r\n\tposition: absolute;\r\n\ttop: 0px;\r\n\tleft: 0px;\r\n\theight: 45px;\r\n\tpadding: 0px 15px 0px 15px;\r\n\tbackground: #00AEEF;\r\n\tborder: none;\r\n\tcolor: #FFFFFF;\r\n\tborder-right: 1px solid transparent;\r\n\tfont-size: 12px;\r\n\twidth: 50px;\r\n}\r\n\r\n.mobile__navbtn {\r\n\tdisplay: block;\r\n\tfloat: right;\r\n\theight: 45px;\r\n\twidth: 50px;\r\n\tbackground: #B10032;\r\n\tcursor: pointer;\r\n\tpadding: 15px;\r\n\tborder-left: 1px solid transparent;\r\n\tfont-size: 12px;\r\n}\r\n\r\n.navbtn__pipe {\r\n\tborder-top: 2px solid #FFFFFF;\r\n\tmargin-bottom: 4px;\r\n}"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/js/javascript.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript",
+    "response_body_sample": "function setInLocalStorage(name, value) {\r\n\tif (typeof(Storage) != \"undefined\") {\r\n\t\tlocalStorage.setItem(name, value);\r\n\t}\r\n}\r\n\r\nfunction getFromLocalStorage(name) {\r\n\tvar value = null;\r\n\tif (typeof(Storage) != \"undefined\") {\r\n\t    value = localStorage.getItem(name);\r\n\t}\r\n\tif (value == null) value = \"\";\r\n\treturn value;\r\n}\r\n\r\nfunction getParameter(paramName) {\r\n var result = null;\r\n if (paramName) {\r\n  var myLocation = String(window.location);\r\n  if (myLocation != null) {\r\n   var idx = myLocation.indexOf('?');\r\n   if (idx != -1) {\r\n    var pairs = myLocation.substring(idx + 1, myLocation.length).split('&');\r\n    for (var i = 0; i < pairs.length; i++) {\r\n     var nameVal = pairs[i].split('=');\r\n     if (nameVal[0] == paramName) result = nameVal[1];\r\n    }\r\n   }\r\n  }\r\n }\r\n return result;\r\n}\r\n\r\nfunction hideMe(objDisplay,objHide,objImage) {\r\n\r\n\tif (objDisplay.style.display == '' ) {\r\n\t\t//alert('hiding');\r\n\t\tobjDisplay.style.display = 'none'; \r\n\t\twriteSessionCookie ('openCat', 'hide');\r\n\t\t"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/css/exhibitors-24.css?v=3",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/css",
+    "response_body_sample": "@charset \"UTF-8\";\r\n@import \"https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200;0,6..12,300;0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;0,6..12,800;0,6..12,900;0,6..12,1000;1,6..12,500&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap\";\r\n@import url(\"https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css\");\r\n:root {\r\n  --mob-nav-height: 52px;\r\n  --container-max-width: 1280px;\r\n  --gap-x: 30px;\r\n}\r\n\r\n/* stylelint-disable scss/at-function-pattern */\r\n/* stylelint-disable selector-no-vendor-prefix */\r\nhtml,\r\nbody {\r\n  padding-top: 0 !important;\r\n  font-family: var(--font-main) !important;\r\n  font-size: 16px;\r\n  -webkit-text-size-adjust: 100%;\r\n  -moz-text-size-adjust: 100%;\r\n  text-size-adjust: 100%;\r\n  -webkit-tap-highlight-color: transparent;\r\n  -webkit-font-smoothing: antialiased;\r\n  color: #000;\r\n}\r\n\r\nbody, h1, h2, h3, h4, h5, th, td, p, input, TEXTAREA, select {\r"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/exhibition/00/06/09/fi-logo-rgb-india%20(1).png",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/png",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0xa2 in position 4: invalid start byte>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/graphics/catalog/spinner_198x198.gif",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/webp",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x9c in position 4: invalid start byte>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/js/search/js-search-IN-2025.js?v=153",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript",
+    "response_body_sample": "$(document).ready(function () {\r\n    window.docuSearchFilter = new SearchFilter(\"docu-filter-results\");\r\n});\r\n\r\nfunction SimpleToggle($element) {\r\n    this.element = $element;\r\n    this.target = $($element.data('target'));\r\n    this.once = $element.data('once');\r\n    this.toggle = $element.data('toggle');\r\n    this.openClass = $element.data('open-class');\r\n    this.closedText = $element.text();\r\n    this.openText = $element.data('open-text');\r\n    this.open = false;\r\n    this.bindEvents();\r\n}\r\n\r\n// Simpler version of Toggle that doesn't change text. This was created to avoid issues with HTML content in the button text.\r\nSimpleToggle.prototype = {\r\n    bindEvents: function () {\r\n        var self = this;\r\n\r\n        this.element.on('click', function (e) {\r\n            e.preventDefault();\r\n            if (self.once) {\r\n                self.target.addClass('slide-open');\r\n                self.element.hide();\r\n            }\r\n            if (self.toggle) {\r\n                self.open = !self.o"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/js/search/in-all.js?v=20",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript",
+    "response_body_sample": "// AComplete\r\nfunction AComplete($input) {\r\n    this.url = $input.data('url');\r\n    this.minChars = $input.data('min-chars') || 2;\r\n    this.form = $input.closest('form');\r\n    this.ac = new Awesomplete($input[0], {\r\n        minChars: this.minChars,\r\n        maxItems: 12\r\n    });\r\n    this.input = $input;\r\n    $('#SugType_val1').val('');\r\n    $('#RecordId_val1').val('');\r\n    this.bindEvents();\r\n}\r\n\r\nAComplete.prototype = {\r\n    bindEvents: function () {\r\n        var self = this;\r\n        this.input.keyup(function (e) {\r\n            var key = e.keyCode;\r\n            if (key > 36 && key < 41 || key == 13 || key == 27) {\r\n            } else {\r\n                //console.log(\"AComplete: \" + $(this).val());\r\n                $.getJSON(self.url + $(this).val().replace('&', '%26').replace('\\'', 'xx').replace(' ', '%20'))\r\n                    .done(function (data) {\r\n                        self.updateList(data);\r\n                    })\r\n                    .fail(function (jqxhr, textStatus, er"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com//47/homepage/00/11/28/img/Informa-Markets-Logo_web.png",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/webp",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0xc0 in position 4: invalid start byte>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/js/oidc/informa-sso.js?v=20",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript",
+    "response_body_sample": "var SSO_SELECTORS = {\r\n\tlogin:  \".sso-login\",\r\n\tlogout: \".sso-logout\"\r\n};\r\n\r\nvar SSO_URLS = {\r\n\tlogin:        \"/live/oidc/sso_login.jsp\",\r\n\tlogoutAction: \"/live/oidc/sso_logout_action.jsp\",\r\n\tsessionCheck: \"/live/oidc/sso_sessioncheck.jsp\"\r\n};\r\n\r\n// Append a cache-busting timestamp parameter to an SSO URL\r\nfunction ssoNoCache(url) {\r\n\treturn url + (url.indexOf(\"?\") === -1 ? \"?\" : \"&\") + \"_=\" + (new Date()).getTime();\r\n}\r\n\r\n// Safe sessionStorage helpers (handle browsers that block storage access)\r\nfunction ssoStorageGet(key)      { try { return sessionStorage.getItem(key); }    catch(e) { return null; } }\r\nfunction ssoStorageSet(key, val) { try { sessionStorage.setItem(key, val); }       catch(e) {} }\r\nfunction ssoStorageRemove(key)   { try { sessionStorage.removeItem(key); }         catch(e) {} }\r\n\r\nfunction ssoLogin() {\r\n\tvar thisPage = window.location.href;\r\n\t//console.log(\"sfLogin, thisPage=\" + thisPage);\r\n\tvar actionId = $(this).data('actionid');\r\n\tif (actionId) {\r\n\t\tif (thisPage."
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/js/log/docu_tr.js?v=22",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript",
+    "response_body_sample": "function getBooleanValue(valueStr) {\r\n\tif ((valueStr) && (valueStr == \"true\")) {\r\n\t\treturn true;\r\n\t} else {\r\n\t\treturn false;\r\n\t}\r\n}\r\n\r\n\r\nfunction getIntValue(valueStr) {\r\n\tif ((valueStr) && (valueStr.length > 0)) {\r\n\t\treturn parseInt(valueStr);\r\n\t} else {\r\n\t\treturn 0;\r\n\t}\r\n}\r\n\r\n\r\nfunction getStringValue(valueStr, isUrl) {\r\n\tif (!valueStr) return \"\";\r\n\tif (isUrl) {\r\n\t\tvalueStr = valueStr.replace(/ /g, '%20').replace(/\\?/g, '%3F').replace(/\\&/g, '%26').replace(/\\=/g, '%3D');\r\n\t}\r\n\treturn valueStr;\r\n}\r\n\r\n\r\nfunction docuAnalyzePage() {\r\n\t//console.log(\"docuAnalyzePage start\");\r\n\ttry {\r\n\t\tvar docuJson = null;\r\n\t\tvar docuTrckBox = jQuery(\"#DocuStatsParams\");\r\n\t\tif (docuTrckBox) {\r\n\t\t\tdocuJson = getDocuJsonFromDiv(docuTrckBox);\r\n\t\t} else {\r\n\t\t\tconsole.log(\"WARNING in docuAnalyzePage: DocuStatsParams not found\");index\r\n\t\t\tdocuJson = getDocuJsonFromPage();\r\n\t\t}\r\n\t\tif (docuJson.url.length == 0) {\r\n\t\t\t// Use current URL\r\n\t\t\tvar url = location.href;\r\n\t\t\turl = url.replace(/ /g, '%20').replace(/\\?/g"
+  },
+  {
+    "url": "https://ekr.zdassets.com/compose/6aa1b400-96db-4e28-9cd0-833b3dceb3d2",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "response_body_sample": "{\"products\":[{\"name\":\"web_widget\",\"id\":\"ubmsupport.zendesk.com\",\"bootstrap\":null,\"features\":[\"chat\"],\"url\":\"https://ekr.zendesk.com/compose_product/web_widget/085e886261f0d12023628909f07df30b795b5d7b?features%5B%5D=chat\",\"assets\":{\"scripts\":[{\"src\":\"https://static.zdassets.com/web_widget/latest/web-widget-framework-16e9e53b1b66ab9653c6.js\"}]}}]}"
+  },
+  {
+    "url": "https://dpm.demdex.net/id?d_visid_ver=5.5.0&d_fieldgroup=MC&d_rtbd=json&d_ver=2&d_orgid=DD4C6A00570E3C0F7F000101%40AdobeOrg&d_nsid=0&ts=1787690654964",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/json;charset=utf-8",
+    "response_body_sample": "{\"d_mid\":\"16703110323643770991764884451360437312\",\"id_sync_ttl\":604800,\"d_blob\":\"6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y\",\"dcs_region\":7,\"d_ottl\":7200,\"ibs\":[{\"id\":\"411\",\"ttl\":10080,\"tag\":\"img\",\"fireURLSync\":1,\"syncOnPage\":1,\"url\":[\"//cm.everesttech.net/cm/dd?d_uuid=16957785111373613161790356310732643823\"]}],\"subdomain\":\"informaglobalexhibitions\",\"tid\":\"pYoTwObXSsk=\"}"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/homepage/00/11/28/img/informa_white_double2.png",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/webp",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0xef in position 24: invalid continuation byte>"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200;0,6..12,300;0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;0,6..12,800;0,6..12,900;0,6..12,1000;1,6..12,500&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/css; charset=utf-8",
+    "response_body_sample": "/* cyrillic-ext */\n@font-face {\n  font-family: 'Nunito Sans';\n  font-style: italic;\n  font-weight: 500;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/nunitosans/v19/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t3NeCAAFOvV9SNjrwlNwjM6W3Y6K5VExd-RaLY50.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n/* cyrillic */\n@font-face {\n  font-family: 'Nunito Sans';\n  font-style: italic;\n  font-weight: 500;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/nunitosans/v19/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t3NeCAAFOvV9SNjrwlNwjM6W3Y6K5VExd-1aLY50.woff2) format('woff2');\n  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;\n}\n/* vietnamese */\n@font-face {\n  font-family: 'Nunito Sans';\n  font-style: italic;\n  font-weight: 500;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/nunitosans/v19/pe0RMImSLYBIv1o4"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/cf-fonts/s/montserrat/5.2.8/latin/400/normal.woff2",
+    "method": "GET",
+    "status": 200,
+    "content_type": "font/woff2",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0xbe in position 18: invalid start byte>"
+  },
+  {
+    "url": "https://transcend-cdn.com/cm/ef49a3f1-d8c1-47d6-88fc-50e41130631f/translations/en.json",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/json",
+    "response_body_sample": "{\"purpose.trackingType.Advertising.description\":\"Helps us and others serve ads relevant to you.\",\"purpose.trackingType.Analytics.description\":\"Help us learn how our site is used and how it performs.\",\"purpose.trackingType.Essential.description\":\"No Consent Needed\",\"purpose.trackingType.Functional.description\":\"Personalization, autofilled forms, etc.\",\"purpose.trackingType.SaleOfInfo.description\":\"Sale of personal information.\",\"ui.src.bottomMenu.backButtonText\":\"Go back\",\"ui.src.bottomMenu.backButtonTooltip\":\"Go back\",\"ui.src.bottomMenu.moreChoicesButtonLabel\":\"Click to show more choices\",\"ui.src.bottomMenu.moreChoicesButtonPrimary\":\"More choices\",\"ui.src.bottomMenu.showPolicyButtonAcceptAll\":\"See our privacy policy\",\"ui.src.bottomMenu.showPolicyButtonAcceptAllOrMoreChoices\":\"See our privacy policy\",\"ui.src.bottomMenu.showPolicyButtonAcceptAllRejectAllToggle\":\"See our privacy policy\",\"ui.src.bottomMenu.showPolicyButtonAcceptOrRejectAdvertising\":\"See our privacy policy\",\"ui.src.bottomMe"
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=14&frm=0&apvc=1&ae=g&auid=1433120828.1787690655&dt=Fi%20India%202026%20Exhibitor%20List&en=page_view&dl=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&scrsrc=www.googletagmanager.com&rnd=1860254383.1787690655&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He68o0v9101324144za200zd9101324144xea&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616986~115938466~115938468~118897920~118897930~119259606~119793974~120385423&tft=1787690655313&tfd=24655&fmt=8",
+    "method": "POST",
+    "status": 200,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier>"
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "response_body_sample": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this software is subject to the Facebook Platform Policy\n* [http://developers.facebook.com/policy/]. This copyright notice shall be\n* included in all copies or substantial portions of the software.\n*\n* THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\n* FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\n* COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\n* IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\n* CONNECTION WI"
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16690379350/?random=1787690655538&cv=11&fst=1787690655538&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be68o0z89101324144za20gzb9101324144zd9101324144xec&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938469~118897920~118897930~119259606~119367802~119367810~120385423&u_w=1280&u_h=720&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&rcb=3&frm=0&tiba=Fi%20India%202026%20Exhibitor%20List&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1433120828.1787690655&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript; charset=UTF-8",
+    "response_body_sample": "(function(){var s = {};(function(){var k=typeof Object.defineProperties==\"function\"?Object.defineProperty:function(b,d,a){if(b==Array.prototype||b==Object.prototype)return b;b[d]=a.value;return b};function l(b){b=[\"object\"==typeof globalThis&&globalThis,b,\"object\"==typeof window&&window,\"object\"==typeof self&&self,\"object\"==typeof global&&global];for(var d=0;d<b.length;++d){var a=b[d];if(a&&a.Math==Math)return a}throw Error(\"Cannot find global object\");} var p=l(this),q=typeof Symbol===\"function\"&&typeof Symbol(\"x\")===\"symbol\",r={},t={};function u(b,d,a){if(!a||b!=null){a=t[d];if(a==null)return b[d];a=b[a];return a!==void 0?a:b[d]}} function v(b,d,a){if(d)a:{var c=b.split(\".\");b=c.length===1;var e=c[0],f;!b&&e in r?f=r:f=p;for(e=0;e<c.length-1;e++){var g=c[e];if(!(g in f))break a;f=f[g]}c=c[c.length-1];a=q&&a===\"es6\"?f[c]:null;d=d(a);d!=null&&(b?k(r,c,{configurable:!0,writable:!0,value:d}):d!==a&&(t[c]===void 0&&(b=Math.random()*1E9>>>0,t[c]=q?p.Symbol(c):\"$jscp$\"+b+\"$\"+c),k(f,t[c],{co"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/js/2024/modules/mob-menu.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript",
+    "response_body_sample": "export function mobMenu() {\n  const openClassName = 'mob-menu-open';\n  const header = document.querySelector('.header-main');\n  const mobMenuTrigger = header.querySelector('button.mob-header__trigger');\n  let mobMenuTop = 164;\n\n  const mql = window.matchMedia('(min-width: 992px)');\n\n  const checkMobMenuTop = () => {\n    const headerRect = header.getBoundingClientRect();\n    mobMenuTop = headerRect.y + headerRect.height;\n    document.documentElement.style.setProperty('--mob-menu-top', `${Math.floor(mobMenuTop)}px`);\n  };\n\n  checkMobMenuTop();\n  window.addEventListener('resize', checkMobMenuTop);\n\n  mobMenuTrigger.addEventListener('click', () => {\n    checkMobMenuTop();\n    document.documentElement.classList.toggle(openClassName);\n  });\n\n  mql.addEventListener('change', (evt) => {\n    if (!evt.matches) return;\n\n    document.documentElement.classList.remove(openClassName);\n  });\n}\n"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/js/2024/modules/expand-mob-sections.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript",
+    "response_body_sample": "export function expandMobSections() {\n  const showClassName = 'show';\n  const sectsSelectors = '.main-menu__item, .header-links, .mob-expand';\n  const expTriggers = document.querySelectorAll('.main-menu__link:not(:link), .header-links__trigger:not(:link), .mob-expand__trigger');\n\n  const mql = window.matchMedia('(min-width: 992px)');\n\n  function expand(sect) {\n    sect.classList.add(showClassName);\n  }\n\n  function collapse(sect) {\n    sect.classList.remove(showClassName);\n  }\n\n  expTriggers.forEach((link) => {\n    const sect = link.closest(sectsSelectors);\n\n    link.addEventListener('click', () => {\n\n      if (mql.matches) return;\n\n      if (sect.classList.contains(showClassName)) {\n        collapse(sect);\n      } else {\n        expand(sect);\n      }\n    });\n  });\n\n  mql.addEventListener('change', (evt) => {\n    if (!evt.matches) return;\n\n    expTriggers.forEach((link) => {\n      const sect = link.closest(sectsSelectors);\n\n      collapse(sect);\n    });\n  });\n}\n"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/bps_pv.gif?bps_object=othe&bps_id=609&time=1787690655641&bps_companyid=-1&e=1",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x87 in position 10: invalid start byte>"
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=3&frm=0&apvc=0&auid=1433120828.1787690655&dt=Fi%20India%202026%20Exhibitor%20List&tid=AW-16690379350&en=page_view&dl=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&scrsrc=www.googletagmanager.com&rnd=1860254383.1787690655&navt=n&npa=0&gtm=45be68o0z89101324144za20gzb9101324144zd9101324144xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938469~118897920~118897930~119259606~119367802~119367810~120385423&tft=1787690655620&tfd=24961&tids=AW-16690379350&fmt=8",
+    "method": "POST",
+    "status": 200,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier>"
+  },
+  {
+    "url": "https://www.google.com/rmkt/collect/16690379350/?random=1787690655538&cv=11&fst=1787690655538&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be68o0z89101324144za20gzb9101324144zd9101324144xec&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938469~118897920~118897930~119259606~119367802~119367810~120385423&u_w=1280&u_h=720&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&rcb=3&frm=0&tiba=Fi%20India%202026%20Exhibitor%20List&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1433120828.1787690655&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+    "method": "POST",
+    "status": 200,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier>"
+  },
+  {
+    "url": "https://www.google.com/pagead/1p-user-list/16690379350/?random=1787690655538&cv=11&fst=1787688000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be68o0z89101324144za20gzb9101324144zd9101324144xec&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938466~115938469~118897920~118897930~119259606~119367802~119367810~120385423&u_w=1280&u_h=720&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&rcb=3&frm=0&tiba=Fi%20India%202026%20Exhibitor%20List&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1433120828.1787690655&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS6wEAQM4h3HZXEkUsJIVGnFkotek33_vCqiDhvBHzx1_73i5fBUz4yrME15lE5TDjdke7ercAw3UuxZR3rgNnNJQS5S_eXdVvEBF1yh7BYQnWJlf61sGg6vk28VtZQqI9k5kE-s2xJxCJcLdEK8KFD2PDWjesknxlA9iwW2dqVmMcwq4jEV5utFJujxH3FwU2uFuWyzLg97mDfhF5NQ-eKa-i_DZBKKElHc36vErsqEgBxeSYQYCvSTV5vrrvKZynexJB2cScGSAErzJPWatwR430MUMliyKzWWUdjpPrrDfeJU7ySR7myBhkKYDt&random=817729262&rmt_tld=0&ipr=y",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x80 in position 10: invalid start byte>"
+  },
+  {
+    "url": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<!DOCTYPE html><html><body></body></html>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "method": "GET",
+    "status": 302,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://11414277.fls.doubleclick.net/activityi;src=11414277;type=fieur0;cat=fieur0;rcb=1;ord=1;num=1665710490315;npa=0;auiddc=1433120828.1787690655;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115616985~115938466~115938468~118897920~118897930~119259606~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690656_zMThI4SlD_sbjhcWYhyoZ7g0AtiHgWojEw;_dc_test=1;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F?",
+    "method": "GET",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/template/47/searchresult.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<a href=\"<$link>\" target=\"_blank\">\r\n    <div class=\"result result_<$type>\">\r\n        {{if IMAGE:notempty}}\r\n            <div class=\"img-holder\"><img src=\"<$image>\"></div>\r\n        {{/IMAGE if}}\r\n        <p class=\"result-type\"><$type_label></p>\r\n        <h3><$title></h3>\r\n        <p><$description></p>\r\n       <span class=\"read-more\">Read more</span>\r\n    </div>\r\n</a>"
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/2763016887315333?v=2.9.385&r=stable&domain=exhibitors.figlobal.com&hme=1a72ec78e057d90ba48afa55a82b063b1c9b6ab7c0155009fecc72226a622ed2&ex_m=113%2C218%2C164%2C25%2C78%2C79%2C156%2C74%2C73%2C11%2C174%2C98%2C19%2C148%2C136%2C43%2C81%2C86%2C144%2C169%2C176%2C29%2C17%2C30%2C31%2C32%2C34%2C52%2C157%2C83%2C121%2C21%2C23%2C48%2C44%2C46%2C45%2C91%2C100%2C104%2C119%2C155%2C158%2C50%2C120%2C27%2C24%2C128%2C75%2C40%2C160%2C159%2C161%2C152%2C150%2C28%2C39%2C63%2C118%2C171%2C76%2C20%2C123%2C89%2C72%2C22%2C93%2C94%2C125%2C92%2C146%2C145%2C149%2C105%2C170%2C173%2C38%2C53%2C122%2C51%2C8%2C4%2C5%2C7%2C6%2C3%2C99%2C110%2C177%2C185%2C232%2C80%2C245%2C244%2C243%2C14%2C26%2C37%2C59%2C112%2C65%2C10%2C69%2C106%2C107%2C108%2C114%2C139%2C35%2C33%2C141%2C142%2C143%2C138%2C137%2C165%2C82%2C168%2C166%2C167%2C54%2C64%2C132%2C18%2C172%2C49%2C293%2C294%2C292%2C307%2C329%2C225%2C214%2C66%2C215%2C213%2C332%2C323%2C56%2C226%2C116%2C140%2C88%2C130%2C58%2C129%2C135%2C134%2C62%2C70%2C68%2C162%2C84%2C85%2C124%2C41%2C36%2C57%2C60%2C109%2C175%2C1%2C133%2C16%2C131%2C12%2C2%2C61%2C101%2C15%2C71%2C67%2C127%2C97%2C96%2C178%2C179%2C102%2C103%2C9%2C111%2C55%2C153%2C95%2C87%2C77%2C126%2C115%2C47%2C154%2C0%2C90%2C147%2C151%2C163%2C42%2C117%2C13%2C180",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "response_body_sample": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this software is subject to the Facebook Platform Policy\n* [http://developers.facebook.com/policy/]. This copyright notice shall be\n* included in all copies or substantial portions of the software.\n*\n* THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\n* FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\n* COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\n* IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\n* CONNECTION WI"
+  },
+  {
+    "url": "https://t.wowanalytics.co.uk/Tracking/TrackUrlGet/?clientid=7bb843de-9334-4ddc-a84b-f66e929e2824&cust1=&cust2=&cust3=&pageUrl=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&pageTitle=Fi%20India%202026%20Exhibitor%20List&referrerUrl=&trackingdata=&sessionId=&pageType=Page&schedule=&utmvalues=&callback=window.wowCallback0",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "response_body_sample": "window.wowCallback0({\"AnonymousId\":\"17d1ea93-d07c-4d30-91b3-48fbefbb6249\",\"Data\":\"\",\"Data2\":\"\",\"Schedule\":\"wowTracking_L\",\"SessionId\":\"17d1ea93-d07c-4d30-91b3-48fbefbb6249\",\"UtmValues\":\"\"});"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=11414277;type=fieur0;cat=fieur0;rcb=1;ord=1;num=1665710490315;npa=0;auiddc=1433120828.1787690655;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tcfd=10000;tag_exp=115616985~115938466~115938468~118897920~118897930~119259606~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690656_zMThI4SlD_sbjhcWYhyoZ7g0AtiHgWojEw;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F?",
+    "method": "POST",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=3788929%2C8390825&time=1787690656501&li_adsId=2a6789c7-83cd-45b6-84e4-e3dc65e02e84&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&tm=gtmv2",
+    "method": "GET",
+    "status": 302,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/e694063b5082/main.js?",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "response_body_sample": "window._cf_chl_opt = {IxnU8:'b'};~function(dl,A,n,D,a,e,R,W,Q,l,S,c,P,Z,y,I){dl=T,function(M,C,TD,dO,i,X){for(TD={M:612,C:520,i:531,X:672,m:511,E:665,z:561,J:419,K:498,p:464,d0:528},dO=T,i=M();!![];)try{if(X=-parseInt(dO(TD.M))/1+-parseInt(dO(TD.C))/2+parseInt(dO(TD.i))/3*(-parseInt(dO(TD.X))/4)+parseInt(dO(TD.m))/5*(parseInt(dO(TD.E))/6)+-parseInt(dO(TD.z))/7*(-parseInt(dO(TD.J))/8)+-parseInt(dO(TD.K))/9+-parseInt(dO(TD.p))/10*(-parseInt(dO(TD.d0))/11),C===X)break;else i.push(i.shift())}catch(m){i.push(i.shift())}}(d,321844),A=this||self,n=A[dl(510)],D=function(TE,Tm,Tt,Tc,TH,dN,M,C,i,X,m,E,z,K,p,d0){for(TE={M:657,C:658,i:472,X:658,m:588},Tm={M:463,C:658,i:454,X:508,m:472,E:477,z:583,J:412,K:518,p:469,d0:451,d1:452,d2:621,d3:657,d4:474},Tt={M:417},Tc={M:512},TH={M:453},dN=dl,M={\"qXCiq\":function(d1,d2){return d1>=d2},\"XzQkk\":function(d1,d2,d3){return d1(d2,d3)},\"ZTiUh\":function(d1,d2){return d1(d2)},\"hMylg\":function(d1,d2){return d1-d2},\"UWzEO\":function(d1,d2){return d1&d2},\"nRWXw\":fun"
+  },
+  {
+    "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=3788929%2C8390825&time=1787690656501&li_adsId=2a6789c7-83cd-45b6-84e4-e3dc65e02e84&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&tm=gtmv2&cookiesTest=true",
+    "method": "GET",
+    "status": 302,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/live/oidc/sso_login.jsp?silent=true&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F",
+    "method": "GET",
+    "status": 302,
+    "content_type": "text/html;charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://identity.informa.com/am/oauth2/alpha/authorize?response_type=code&client_id=DOCU-APP&redirect_uri=https%3A%2F%2Fexhibitors.figlobal.com%2Flive%2Foidc%2Fsso_redirect.jsp&scope=openid+profile+email+first_name+last_name&state=a4643d46-2249-479f-98fd-a035369b33fd&prompt=none",
+    "method": "GET",
+    "status": 302,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://www.linkedin.com/px/li_sync?redirect=https%3A%2F%2Fpx.ads.linkedin.com%2Fcollect%3Fv%3D2%26fmt%3Djs%26pid%3D3788929%252C8390825%26time%3D1787690656501%26li_adsId%3D2a6789c7-83cd-45b6-84e4-e3dc65e02e84%26url%3Dhttps%253A%252F%252Fexhibitors.figlobal.com%252Ffii26%252F%26tm%3Dgtmv2%26cookiesTest%3Dtrue%26liSync%3Dtrue",
+    "method": "GET",
+    "status": 302,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;dc_pre=CLbqp9TSvJYDFckOPgMd6qEniQ;src=11414277;type=fieur0;cat=fieur0;rcb=1;ord=1;num=1665710490315;npa=0;auiddc=1433120828.1787690655;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tcfd=10000;tag_exp=115616985~115938466~115938468~118897920~118897930~119259606~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690656_zMThI4SlD_sbjhcWYhyoZ7g0AtiHgWojEw;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F?",
+    "method": "GET",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/live/oidc/sso_redirect.jsp?error_description=The%20request%20requires%20some%20interaction%20that%20is%20not%20allowed.&state=a4643d46-2249-479f-98fd-a035369b33fd&error=interaction_required",
+    "method": "GET",
+    "status": 302,
+    "content_type": "text/html;charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/live/oidc/sso_sessioncheck.jsp?_=1787690656071",
+    "method": "POST",
+    "status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://bat.bing.com/action/0?ti=151003778&tm=gtm002&Ver=2&mid=fa1588ac-4e91-48dc-9fa5-bab79c0c1698&bo=2&sid=bcf3ba00a0c511f19b9c0d6a3bf0e0ed&vid=bcf3d8f0a0c511f1b4dae900dd95cb5b&vids=1&msclkid=N&gtm_tag_source=1&pi=0&lg=en-US&sw=1280&sh=720&sc=24&nwd=1&tl=Fi%20India%202026%20Exhibitor%20List&p=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&r=&lt=25428&evt=pageLoad&sv=2&asc=G&cdb=AQAS&rn=521487",
+    "method": "GET",
+    "status": 204,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://adservice.google.com/ddm/fls/z/dc_pre=CKWUqdTSvJYDFU7QGAIdescLpQ;src=11414277;type=fieur0;cat=fieur0;rcb=1;ord=1;num=1665710490315;npa=0;auiddc=*;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115616985~115938466~115938468~118897920~118897930~119259606~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690656_zMThI4SlD_sbjhcWYhyoZ7g0AtiHgWojEw;_dc_test=1;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://s734445500.t.eloqua.com/visitor/v200/svrGP?pps=3&siteid=734445500&ref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&ref2=elqNone&tzo=0&ms=434&optin=disabled",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://informaglobalexhibitions.d3.sc.omtrdc.net/b/ss/informafiglobal,informaglobalprod,/1/JS-2.23.0-LGU4/s68015471355526?AQB=1&ndh=1&pf=1&t=25%2F7%2F2026%2020%3A44%3A16%202%200&mid=16703110323643770991764884451360437312&aamlh=7&ce=UTF-8&cdp=3&pageName=Food%20Ingredients%20Global%20Online%20and%20In-Person%20Exhibitor%20List&g=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&c.&getPreviousValue=3.0.1&getValOnce=3.0.1&apl=4.0&inList=3.0&getAndPersistValue=3.0.1&getTimeParting=6.3&.c&cc=USD&server=exhibitors.figlobal.com&v0=Unspecified&events=event23&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&c1=D%3Dv1&v1=D%3Dmid&c9=Food%20Ingredients%20%26%20Health%20Ingredients%20Europe%202024&v9=Food%20Ingredients%20%26%20Health%20Ingredients%20Europe%202024&c10=Food%20ingredients%20Europe&v10=Food%20ingredients%20Europe&c15=Direct&v15=Direct&c16=Direct&v16=Direct&c19=Unspecified&c20=-1787690630.659&v20=-1787690630.659&c21=Food%20Ingredients%20Global%20Online%20and%20In-Person%20Exhibitor%20List&v21=Food%20Ingredients%20Global%20Online%20and%20In-Person%20Exhibitor%20List&c23=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&c29=year%3D2026%20%7C%20month%3DAugust%20%7C%20date%3D25%20%7C%20day%3DTuesday%20%7C%20time%3D10%3A44%20PM&v37=1&v38=year%3D2026%20%7C%20month%3DAugust%20%7C%20date%3D25%20%7C%20day%3DTuesday%20%7C%20time%3D10%3A44%20PM&c39=1280&c40=720&c41=Landscape&c43=HLN24FIE&v43=HLN24FIE&v54=First%20Visit&c71=informafiglobal&v71=informafiglobal&v75=Unspecified&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=DD4C6A00570E3C0F7F000101%40AdobeOrg&AQE=1",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/live/search/search_exhibition46json.jsp?site=47&eventid=609&eventid=609&types=all",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/2472324229793231?v=2.9.385&r=stable&domain=exhibitors.figlobal.com&hme=1a72ec78e057d90ba48afa55a82b063b1c9b6ab7c0155009fecc72226a622ed2&ex_m=113%2C218%2C164%2C25%2C78%2C79%2C156%2C74%2C73%2C11%2C174%2C98%2C19%2C148%2C136%2C43%2C81%2C86%2C144%2C169%2C176%2C29%2C17%2C30%2C31%2C32%2C34%2C52%2C157%2C83%2C121%2C21%2C23%2C48%2C44%2C46%2C45%2C91%2C100%2C104%2C119%2C155%2C158%2C50%2C120%2C27%2C24%2C128%2C75%2C40%2C160%2C159%2C161%2C152%2C150%2C28%2C39%2C63%2C118%2C171%2C76%2C20%2C123%2C89%2C72%2C22%2C93%2C94%2C125%2C92%2C146%2C145%2C149%2C105%2C170%2C173%2C38%2C53%2C122%2C51%2C8%2C4%2C5%2C7%2C6%2C3%2C99%2C110%2C177%2C185%2C232%2C80%2C245%2C244%2C243%2C14%2C26%2C37%2C59%2C112%2C65%2C10%2C69%2C106%2C107%2C108%2C114%2C139%2C35%2C33%2C141%2C142%2C143%2C138%2C137%2C165%2C82%2C168%2C166%2C167%2C54%2C64%2C132%2C18%2C172%2C49%2C293%2C294%2C292%2C307%2C329%2C225%2C214%2C66%2C215%2C213%2C332%2C323%2C56%2C226%2C116%2C140%2C88%2C130%2C58%2C129%2C135%2C134%2C62%2C70%2C68%2C162%2C84%2C85%2C124%2C41%2C36%2C57%2C60%2C109%2C175%2C1%2C133%2C16%2C131%2C12%2C2%2C61%2C101%2C15%2C71%2C67%2C127%2C97%2C96%2C178%2C179%2C102%2C103%2C9%2C111%2C55%2C153%2C95%2C87%2C77%2C126%2C115%2C47%2C154%2C0%2C90%2C147%2C151%2C163%2C42%2C117%2C13%2C180%2C242%2C240%2C235%2C237%2C238%2C239%2C236%2C224%2C241%2C234%2C206%2C200%2C204%2C205%2C203%2C198%2C351%2C209%2C201%2C202%2C228%2C199%2C197%2C249%2C219%2C191%2C192%2C187%2C193%2C190%2C188%2C189%2C186%2C184%2C195%2C196%2C194%2C295%2C350%2C316%2C317%2C314%2C315%2C313%2C207%2C252%2C259%2C260%2C253%2C255%2C258%2C256%2C257%2C254%2C251%2C270%2C264%2C267%2C263%2C271%2C268%2C262%2C266%2C269%2C265%2C261%2C309%2C326",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://polo.feathr.co/v1/accounts/5c9545f58e0fad4b82251841/integrations",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/json",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://px.ads.linkedin.com/attribution_trigger?pid=3788929%2C8390825&time=1787690656501&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&tm=gtmv2",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/json",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/e694063b5082/0.328071601109322:1787688024:VzYrQs1KYgLNXAyBrS5XQ7Gpcc0FxnlRjTtNWbGz5s0/a30d6eb6f9ebcc6e",
+    "method": "POST",
+    "status": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/30/50/20/result305020-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/23/79/result322379-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/09/19/result320919-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/47/94/93/result479493-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/23/78/result322378-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/26/69/54/result266954-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/83/54/result328354-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/25/06/69/result250669-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/31/53/09/result315309-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/31/40/56/result314056-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=3788929%2C8390825&time=1787690656501&li_adsId=2a6789c7-83cd-45b6-84e4-e3dc65e02e84&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&tm=gtmv2&cookiesTest=true&liSync=true",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/javascript",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/fii26/",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<!DOCTYPE html>\n<html>\n<head>\n    <meta name=\"viewport\" content=\"width=device-width, height=device-height, initial-scale=1.0\">\n\n\t<title>Fi India 2026 Exhibitor List</title>\n\n\t<meta name=\"description\" content=\"Fi India 2026\" />\n\n<!-- Homepage 2379 head_scripts_fie24.inc -->\r\n\r\n<script>\r\n  window.dataLayer = window.dataLayer || [];\r\n  if (typeof(Storage) !== \"undefined\") {\r\n    var email = localStorage.getItem(\"EMAIL\");\r\n    if (email) dataLayer.push({ \"user_email\": email });\r\n  }\r\n  var m_docuSiteId = 47;\r\n</script>\r\n\r\n<script type=\"text/javascript\" src=\"/js/javascript.js\"></script>\r\n\r\n\r\n\r\n<style type=\"text/css\">@font-face {font-family:'Open Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/s/open-sans/5.2.7/math/400/normal.woff2);unicode-range:U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203"
+  },
+  {
+    "url": "https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript; charset=UTF-8",
+    "response_body_sample": "/*! jQuery v1.12.0 | (c) jQuery Foundation | jquery.org/license */\n!function(a,b){\"object\"==typeof module&&\"object\"==typeof module.exports?module.exports=a.document?b(a,!0):function(a){if(!a.document)throw new Error(\"jQuery requires a window with a document\");return b(a)}:b(a)}(\"undefined\"!=typeof window?window:this,function(a,b){var c=[],d=a.document,e=c.slice,f=c.concat,g=c.push,h=c.indexOf,i={},j=i.toString,k=i.hasOwnProperty,l={},m=\"1.12.0\",n=function(a,b){return new n.fn.init(a,b)},o=/^[\\s\\uFEFF\\xA0]+|[\\s\\uFEFF\\xA0]+$/g,p=/^-ms-/,q=/-([\\da-z])/gi,r=function(a,b){return b.toUpperCase()};n.fn=n.prototype={jquery:m,constructor:n,selector:\"\",length:0,toArray:function(){return e.call(this)},get:function(a){return null!=a?0>a?this[a+this.length]:this[a]:e.call(this)},pushStack:function(a){var b=n.merge(this.constructor(),a);return b.prevObject=this,b.context=this.context,b},each:function(a){return n.each(this,a)},map:function(a){return this.pushStack(n.map(this,function(b,c){return a.ca"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/build17/css/stylesIN.css?v=20251126f",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/css/informa_corporate.css",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/exhibition/00/06/09/fi-logo-rgb-india%20(1).png",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/css/exh-filters-24.css",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/css/exhibitors-24.css?v=3",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/graphics/catalog/spinner_198x198.gif",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/js/javascript.js",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/js/2024/exh-interface.js",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/build17/css/exh-list-external.css?v=190722a",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com//47/homepage/00/11/28/img/Informa-Markets-Logo_web.png",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/js/search/js-search-IN-2025.js?v=153",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/cf-fonts/s/montserrat/5.2.8/latin/400/normal.woff2",
+    "method": "GET",
+    "status": 200,
+    "content_type": "font/woff2",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier>"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200;0,6..12,300;0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;0,6..12,800;0,6..12,900;0,6..12,1000;1,6..12,500&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/css; charset=utf-8",
+    "response_body_sample": "/* cyrillic-ext */\n@font-face {\n  font-family: 'Nunito Sans';\n  font-style: italic;\n  font-weight: 500;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/nunitosans/v19/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t3NeCAAFOvV9SNjrwlNwjM6W3Y6K5VExd-RaLY50.woff2) format('woff2');\n  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;\n}\n/* cyrillic */\n@font-face {\n  font-family: 'Nunito Sans';\n  font-style: italic;\n  font-weight: 500;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/nunitosans/v19/pe0RMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t3NeCAAFOvV9SNjrwlNwjM6W3Y6K5VExd-1aLY50.woff2) format('woff2');\n  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;\n}\n/* vietnamese */\n@font-face {\n  font-family: 'Nunito Sans';\n  font-style: italic;\n  font-weight: 500;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(https://fonts.gstatic.com/s/nunitosans/v19/pe0RMImSLYBIv1o4"
+  },
+  {
+    "url": "https://ekr.zdassets.com/compose/6aa1b400-96db-4e28-9cd0-833b3dceb3d2",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "response_body_sample": "{\"products\":[{\"name\":\"web_widget\",\"id\":\"ubmsupport.zendesk.com\",\"bootstrap\":null,\"features\":[\"chat\"],\"url\":\"https://ekr.zendesk.com/compose_product/web_widget/085e886261f0d12023628909f07df30b795b5d7b?features%5B%5D=chat\",\"assets\":{\"scripts\":[{\"src\":\"https://static.zdassets.com/web_widget/latest/web-widget-framework-16e9e53b1b66ab9653c6.js\"}]}}]}"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/js/search/in-all.js?v=20",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/homepage/00/11/28/img/informa_white_double2.png",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/webp",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0xef in position 24: invalid continuation byte>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/js/oidc/informa-sso.js?v=20",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/js/log/docu_tr.js?v=22",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/js/2024/modules/mob-menu.js",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/js/2024/modules/expand-mob-sections.js",
+    "method": "GET",
+    "status": 304,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/cdn-cgi/challenge-platform/scripts/jsd/main.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/javascript; charset=UTF-8",
+    "response_body_sample": "window._cf_chl_opt = {IxnU8:'b'};~function(dl,A,n,D,a,e,R,W,Q,l,S,c,P,Z,y,I){dl=T,function(M,C,TD,dO,i,X){for(TD={M:612,C:520,i:531,X:672,m:511,E:665,z:561,J:419,K:498,p:464,d0:528},dO=T,i=M();!![];)try{if(X=-parseInt(dO(TD.M))/1+-parseInt(dO(TD.C))/2+parseInt(dO(TD.i))/3*(-parseInt(dO(TD.X))/4)+parseInt(dO(TD.m))/5*(parseInt(dO(TD.E))/6)+-parseInt(dO(TD.z))/7*(-parseInt(dO(TD.J))/8)+-parseInt(dO(TD.K))/9+-parseInt(dO(TD.p))/10*(-parseInt(dO(TD.d0))/11),C===X)break;else i.push(i.shift())}catch(m){i.push(i.shift())}}(d,321844),A=this||self,n=A[dl(510)],D=function(TE,Tm,Tt,Tc,TH,dN,M,C,i,X,m,E,z,K,p,d0){for(TE={M:657,C:658,i:472,X:658,m:588},Tm={M:463,C:658,i:454,X:508,m:472,E:477,z:583,J:412,K:518,p:469,d0:451,d1:452,d2:621,d3:657,d4:474},Tt={M:417},Tc={M:512},TH={M:453},dN=dl,M={\"qXCiq\":function(d1,d2){return d1>=d2},\"XzQkk\":function(d1,d2,d3){return d1(d2,d3)},\"ZTiUh\":function(d1,d2){return d1(d2)},\"hMylg\":function(d1,d2){return d1-d2},\"UWzEO\":function(d1,d2){return d1&d2},\"nRWXw\":fun"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/47/template/47/searchresult.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<a href=\"<$link>\" target=\"_blank\">\r\n    <div class=\"result result_<$type>\">\r\n        {{if IMAGE:notempty}}\r\n            <div class=\"img-holder\"><img src=\"<$image>\"></div>\r\n        {{/IMAGE if}}\r\n        <p class=\"result-type\"><$type_label></p>\r\n        <h3><$title></h3>\r\n        <p><$description></p>\r\n       <span class=\"read-more\">Read more</span>\r\n    </div>\r\n</a>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/bps_pv.gif?bps_object=othe&bps_id=609&time=1787690657373&bps_companyid=-1&e=1",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x87 in position 10: invalid start byte>"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/cdn-cgi/challenge-platform/h/b/jsd/oneshot/e694063b5082/0.328071601109322:1787688024:VzYrQs1KYgLNXAyBrS5XQ7Gpcc0FxnlRjTtNWbGz5s0/a30d6eb6f9ebcc6e",
+    "method": "POST",
+    "status": 200,
+    "content_type": "text/plain; charset=UTF-8",
+    "response_body_sample": ""
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/live/oidc/sso_sessioncheck.jsp?_=1787690657392",
+    "method": "POST",
+    "status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "response_body_sample": "\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nERROR\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n"
+  },
+  {
+    "url": "https://transcend-cdn.com/cm/ef49a3f1-d8c1-47d6-88fc-50e41130631f/translations/en.json",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/json",
+    "response_body_sample": "{\"purpose.trackingType.Advertising.description\":\"Helps us and others serve ads relevant to you.\",\"purpose.trackingType.Analytics.description\":\"Help us learn how our site is used and how it performs.\",\"purpose.trackingType.Essential.description\":\"No Consent Needed\",\"purpose.trackingType.Functional.description\":\"Personalization, autofilled forms, etc.\",\"purpose.trackingType.SaleOfInfo.description\":\"Sale of personal information.\",\"ui.src.bottomMenu.backButtonText\":\"Go back\",\"ui.src.bottomMenu.backButtonTooltip\":\"Go back\",\"ui.src.bottomMenu.moreChoicesButtonLabel\":\"Click to show more choices\",\"ui.src.bottomMenu.moreChoicesButtonPrimary\":\"More choices\",\"ui.src.bottomMenu.showPolicyButtonAcceptAll\":\"See our privacy policy\",\"ui.src.bottomMenu.showPolicyButtonAcceptAllOrMoreChoices\":\"See our privacy policy\",\"ui.src.bottomMenu.showPolicyButtonAcceptAllRejectAllToggle\":\"See our privacy policy\",\"ui.src.bottomMenu.showPolicyButtonAcceptOrRejectAdvertising\":\"See our privacy policy\",\"ui.src.bottomMe"
+  },
+  {
+    "url": "https://connect.facebook.net/en_US/fbevents.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "response_body_sample": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this software is subject to the Facebook Platform Policy\n* [http://developers.facebook.com/policy/]. This copyright notice shall be\n* included in all copies or substantial portions of the software.\n*\n* THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\n* FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\n* COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\n* IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\n* CONNECTION WI"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/live/search/search_exhibition46json.jsp?site=47&eventid=609&eventid=609&types=all",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html;charset=UTF-8",
+    "response_body_sample": "\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n{\n\t\"facets\" : [\n\t\t{\n\t\t\t\"title\" : \"Company Type\",\n\t\t\t\"showmoreText\" : \"Show more types\",\n\t\t\t\"filters\" : [\n\t\t\t\t{\n\t\t\t\t\t\"name\" : \"Consulting\",\n\t\t\t\t\t\"value\" : 0\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"name\" : \"Contract Manufacturer\",\n\t\t\t\t\t\"value\" : 1\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"name\" : \"Distributor\",\n\t\t\t\t\t\"value\" : 2\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"name\" : \"Food Safety, Quality and Service\",\n\t\t\t\t\t\"value\" : 3\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"name\" : \"Government /Pavilion Organiser /Trade Association\",\n\t\t\t\t\t\"value\" : 4\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"name\" : \"Import / Export Services\",\n\t\t\t\t\t\"value\" : 5\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"name\" : \"Manufacturer: Finished Food Products\",\n\t\t\t\t\t\"value\" : 6\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"name\" : \"Manufacturer: Food & Beverage Finished Products\",\n\t\t\t\t\t\"value\" : 7\n\t\t\t\t},\n\t\t\t\t{\n\t\t\t\t\t\"name\" : \"Manufacturer: Ingredients / Additives\",\n\t\t\t\t\t\"value\" : 8\n\t\t\t\t},\n\t\t\t\t"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/23/78/result322378-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"322378\" data-companyid=\"322378\" data-companyname=\"Aadi Giri Pvt Ltd\" data-recordname=\"Aadi Giri Pvt Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Aadi Giri Pvt Ltd</h4>\n        <span class=\"stand\">4G89</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/AG%20Aadigiri%20Reg%20Logo%20(2)-comp322378.jpg\" alt=\"Aadi Giri Pvt Ltd\" />\n            </div>\n<p>AADI GIRI PRIVATE LIMITED is a trusted pan-India importer and distributor of premium amino acids and nutraceutical ingredients, serving the pharmaceutical, nutraceutical, and sports nutrition industries. Partnering with globally recognized manufacturers, we provide high-quality ingredients backed by t"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/23/79/result322379-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"322379\" data-companyid=\"322379\" data-companyname=\"Aadvik Foods & Products Pvt Ltd\" data-recordname=\"Aadvik Foods & Products Pvt Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Aadvik Foods & Products Pvt Ltd</h4>\n        <span class=\"stand\">3G57</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/download-comp322379.jpg\" alt=\"Aadvik Foods & Products Pvt Ltd\" />\n            </div>\n            <br clear=\"all\">\n            <div class=\"cta\">\n                <div class=\"visit-us\">Visit us at stand <b>stand 3G57</b></div>\n                <div class=\"contact-buttons\">\n                    <a href=\"#\" class=\"button docu-stats-event-dynamic\" data-tableid=\"30"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/26/69/54/result266954-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"266954\" data-companyid=\"266954\" data-companyname=\"Aarkay Food Products Ltd\" data-recordname=\"Aarkay Food Products Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Aarkay Food Products Ltd</h4>\n        <span class=\"stand\">4B56</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/aarkay-comp266954.png\" alt=\"Aarkay Food Products Ltd\" />\n            </div>\n<p>Aarkay Food Products Ltd is a leading manufacturer of Natural Food Ingredients and Specialty Additives with a diversified product portfolio. Core to our expertise is low temperature Spray Drying Technology through which we manufacturer an assortment of products like:-<ul><li>Natural Food Colours</li"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/47/94/93/result479493-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"479493\" data-companyid=\"479493\" data-companyname=\"AB Bioproducts India LLP\" data-recordname=\"AB Bioproducts India LLP\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>AB Bioproducts India LLP</h4>\n        <span class=\"stand\">4D100</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/ab-bio-logo-comp479493.jpg\" alt=\"AB Bioproducts India LLP\" />\n            </div>\n<p>Our goal is to provide the right services at the right time so that our customers can benefit from it for long period of time.<br>\r\n<br>\r\nWe are company base in Mumbai, India. Our expertise is sales, marketing and distribution of specialty&nbsp; food ingredients.<br>\r\n<br></p>\n            <br "
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/30/50/20/result305020-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"305020\" data-companyid=\"305020\" data-companyname=\"Ab Mauri India Pvt. Ltd.\" data-recordname=\"Ab Mauri India Pvt. Ltd.\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>AB Mauri India Pvt Ltd</h4>\n        <span class=\"stand\">4F100</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/FI%20Logo-comp305020.jpg\" alt=\"AB Mauri India Pvt Ltd\" />\n            </div>\n<p><b>A B Mauri India Private Limited</b>, a part of the Associated British Foods,\r\nthe one stop shop for all your Spices, Spice Blends &amp; Seasonings\r\nrequirements from the land of Spices, India. Incorporated in 1991 as Cochin\r\nSpices Pvt. Ltd. as a joint venture with Tones Inc. USA, now AB Mauri ha"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/28/23/16/result282316-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"282316\" data-companyid=\"282316\" data-companyname=\"Abhaya International LLP\" data-recordname=\"Abhaya International LLP\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Abhaya International LLP</h4>\n        <span class=\"stand\">4C56</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/logo-comp282316.png\" alt=\"Abhaya International LLP\" />\n            </div>\n<p>Abhaya International is one of India's leading &nbsp;importer and distributor of ingredients for the foods &amp; health and nutrition industry.\r\nWe have a comprehensive range of Emulsifiers, Proteins, Fibers and\r\nImprover systems. Our extensive portfolio of\r\nproducts finds use in bakery, confectionery"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/09/19/result320919-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"320919\" data-companyid=\"320919\" data-companyname=\"Accelerated Freeze Drying Company Limited\" data-recordname=\"Accelerated Freeze Drying Company Limited\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Accelerated Freeze Drying Co Ltd</h4>\n        <span class=\"stand\">3A13</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/afdc-logo-comp320919.png\" alt=\"Accelerated Freeze Drying Co Ltd\" />\n            </div>\n<p>Accelerated Freeze Drying Company (AFDC) is the flagship company of Amalgam Group and was set up in 1986 in collaboration with Nissin Foods Ltd., Japan.<br>\r\n<br>\r\nAFDC is the First and the largest Freeze Drying (FD) company in India.<br>\r\n<br>\r\nI"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/25/06/69/result250669-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"250669\" data-companyid=\"250669\" data-companyname=\"ACE International Limited\" data-recordname=\"ACE International Limited\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>ACE International Limited</h4>\n        <span class=\"stand\">4B06</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/logo%20final-comp250669.png\" alt=\"ACE International Limited\" />\n            </div>\n<p>Mahaan Milk Foods and Ace International established in 1980s is a market leader in the dairy and food ingredients industry and is committed to providing safe, quality, nutritious and healthy foods. With state-of-the-art manufacturing facilities, constant innovation and investments in infra"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/25/04/01/result250401-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"250401\" data-companyid=\"250401\" data-companyname=\"Actus Nutrition\" data-recordname=\"Actus Nutrition\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Actus Nutrition</h4>\n        <span class=\"stand\">4B34</span>\n        <span class=\"country\">United States</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/actus-stacked-1-comp250401.png\" alt=\"Actus Nutrition\" />\n            </div>\n<p><b>Actus Nutrition</b> is a global leader in the manufacturing of nutritional dairy\r\nprotein ingredients for the health and wellness, sports nutrition and\r\nfunctional food industries. We are the largest manufacturer of whey protein\r\nisolates, with the core of our business in high protein ingredients.<br>\r\n<br>\r\nActus "
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/83/54/result328354-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"328354\" data-companyid=\"328354\" data-companyname=\"Aditya Birla Speciality Chemicals Pvt Ltd\" data-recordname=\"Aditya Birla Speciality Chemicals Pvt Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Aditya Birla Speciality Chemicals Pvt Ltd</h4>\n        <span class=\"stand\">3B02</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/47/staticpage/00/07/19/site/WW_iN_RGB_edit.png\" alt=\"Aditya Birla Speciality Chemicals Pvt Ltd\" />\n            </div>\n            <br clear=\"all\">\n            <div class=\"categories\">\n                Categories: <a href=\"https://www.ingredientsnetwork.com/diphosphates-code015447.html\" class=\"subcategory\">Diphosphates</a><span "
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/27/28/61/result272861-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"272861\" data-companyid=\"272861\" data-companyname=\"Aditya Chemicals\" data-recordname=\"Aditya Chemicals\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Aditya Chemicals</h4>\n        <span class=\"stand\">4F85</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/ac-logo-02-comp272861.jpg\" alt=\"Aditya Chemicals\" />\n            </div>\n<p>Aditya Chemicals is a global manufacturer specializing in\r\nthe development , production and marketing of API, Excipients , Nutraceuticals\r\n, Cosmeceuticals , Food Additive, Feed Additive since 1992. Headed by highly\r\nqualified and well experienced technocrats and backed by efficient team of\r\nqualified and skilled professionals"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/31/53/09/result315309-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"315309\" data-companyid=\"315309\" data-companyname=\"Advenza Global Limited\" data-recordname=\"Advenza Global Limited\" data-client=\"true\" data-tierid=\"38\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Advenza Global Limited</h4>\n        <span class=\"stand\">4C99</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/Logo_Advenza_2023-comp315309.png\" alt=\"Advenza Global Limited\" />\n            </div>\n<p>Advenza is one of the leading probiotic and enzyme solution provider in India with high quality backed with scientific research aimed to improve the health and wellness natural way. We are 65+ years old company striving to serve Unique, Innovative and Quality enzyme and custom probiotics solution"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/27/21/98/result272198-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"272198\" data-companyid=\"272198\" data-companyname=\"Agarwal Life Sciences Pvt Ltd\" data-recordname=\"Agarwal Life Sciences Pvt Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Agarwal Life Sciences Pvt Ltd</h4>\n        <span class=\"stand\">3D77</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/Agrawal%20Life%20Sciences%20Pvt.%20Ltd.-comp272198.jpg\" alt=\"Agarwal Life Sciences Pvt Ltd\" />\n            </div>\n<p>We,<b> Agarwal Life Sciences Pvt. Ltd.</b> are an Mineral Supplements and Specialty Chemicals manufacturer & FSSC 22000 Company based in\r\nMumbai, India.&nbsp;&nbsp;We are one of the largest\r\nmanufacturers of quality Iron Supplements FERROUS FUMARA"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/48/09/42/result480942-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"480942\" data-companyid=\"480942\" data-companyname=\"Agrum Foods India Limited\" data-recordname=\"Agrum Foods India Limited\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Agrum Foods India Limited</h4>\n        <span class=\"stand\">4B88</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/47/staticpage/00/07/19/site/WW_iN_RGB_edit.png\" alt=\"Agrum Foods India Limited\" />\n            </div>\n            <br clear=\"all\">\n            <div class=\"cta\">\n                <div class=\"visit-us\">Visit us at stand <b>stand 4B88</b></div>\n                <div class=\"contact-buttons\">\n                    <a href=\"#\" class=\"button docu-stats-event-dynamic\" data-tableid=\"303"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/31/40/55/result314055-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"314055\" data-companyid=\"314055\" data-companyname=\"AIMCHEM Ingredients Pvt Ltd\" data-recordname=\"AIMCHEM Ingredients Pvt Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>AIMCHEM Ingredients Pvt Ltd</h4>\n        <span class=\"stand\">4A15a</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/AIM%20CHME%20LOGO-comp314055.png\" alt=\"AIMCHEM Ingredients Pvt Ltd\" />\n            </div>\n<p><b>AIMCHEM Ingredients Pvt Ltd<br></b>\r\n\r\n\r\n\r\n\r\n<br>\r\n\r\n\r\n\r\n\r\n\"<b>Strategic Sourcing. Functional Ingredients. Global Partnerships</b>\"<br>\r\n\r\n\r\n<br><b>\r\n\r\n\r\n\r\nAbout Us</b>: Since 1998, <b>AIMCHEM Ingredients Pvt Ltd </b>has been a trusted partner in delivering high-quality fo"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/77/24/result327724-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"327724\" data-companyid=\"327724\" data-companyname=\"Ajinomoto India Pvt Ltd.\" data-recordname=\"Ajinomoto India Pvt Ltd.\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Ajinomoto India Pvt Ltd.</h4>\n        <span class=\"stand\">4G10</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/untitled-1-comp327724.png\" alt=\"Ajinomoto India Pvt Ltd.\" />\n            </div>\n<p>AJINOMOTO is committed to contributing to greater wellness\r\nworldwide through&nbsp;Amino Science. We offer a wide range of umami solutions,\r\nfrom traditional products like&nbsp;AJI-NO-MOTO\u00ae (MSG)&nbsp;and&nbsp;AJITIDE\u00ae\r\n(I+G)&nbsp;to next-generation innovations like&nbsp;AJIMATE-IG.\r\nOur&nbsp;AC"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/31/40/56/result314056-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"314056\" data-companyid=\"314056\" data-companyname=\"Akay Industries\" data-recordname=\"Akay Industries\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Akay Industries</h4>\n        <span class=\"stand\">4G13</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/47/staticpage/00/07/19/site/WW_iN_RGB_edit.png\" alt=\"Akay Industries\" />\n            </div>\n            <br clear=\"all\">\n            <div class=\"cta\">\n                <div class=\"visit-us\">Visit us at stand <b>stand 4G13</b></div>\n                <div class=\"contact-buttons\">\n                    <a href=\"#\" class=\"button docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"314056\" data-companyid="
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/25/06/43/result250643-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"250643\" data-companyid=\"250643\" data-companyname=\"ALLIANCE\" data-recordname=\"ALLIANCE\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>ALLIANCE</h4>\n        <span class=\"stand\">4G69</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/c250643img_XL-comp250643.jpg\" alt=\"ALLIANCE\" />\n            </div>\n<p>Discover Our Latest Innovations at FI India\r\n<br><br>At FI India, <b>ALLIANCE </b>is proud to present a wide range of high-quality ingredients designed to meet the evolving needs of the food and allied industries. Our portfolio includes flavors, sweeteners, preservatives, and functional ingredients such as thickeners, emulsifiers, dietary supplements, ant"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/47/94/94/result479494-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"479494\" data-companyid=\"479494\" data-companyname=\"Alterra Global LLP\" data-recordname=\"Alterra Global LLP\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Alterra Global LLP</h4>\n        <span class=\"stand\">4D94</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/47/staticpage/00/07/19/site/WW_iN_RGB_edit.png\" alt=\"Alterra Global LLP\" />\n            </div>\n            <br clear=\"all\">\n            <div class=\"cta\">\n                <div class=\"visit-us\">Visit us at stand <b>stand 4D94</b></div>\n                <div class=\"contact-buttons\">\n                    <a href=\"#\" class=\"button docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"479494\" dat"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/82/93/result328293-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"328293\" data-companyid=\"328293\" data-companyname=\"Amar Aquatic\" data-recordname=\"Amar Aquatic\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Amar Aquatic</h4>\n        <span class=\"stand\">4C96</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/download%20(3)-comp328293.png\" alt=\"Amar Aquatic\" />\n            </div>\n<p>Gujarat, India based Amar Aquatic (A Unit of Amar Polyfils Pvt. Ltd.) is running efficiently under the guidance of Dr. Udayraj Mishra and Mr. Ram B. Panjri (Owners). Owing to their sheer dedication and hard work, the company has shown astonishing results and is still growing rapidly. We are a reliable name in this domain and our clientele"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/27/18/87/result271887-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"271887\" data-companyid=\"271887\" data-companyname=\"Ambe NS Agro Products Pvt Ltd\" data-recordname=\"Ambe NS Agro Products Pvt Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Ambe NS Agro Products Pvt Ltd</h4>\n        <span class=\"stand\">4C80</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/sitelogo-comp271887.jpg\" alt=\"Ambe NS Agro Products Pvt Ltd\" />\n            </div>\n<p><b>Ambe Ns Agro Products Pvt Ltd</b>&nbsp;is the Pioneer Manufacturer, Supplier, Wholesaler and Exporter of High-quality Herbal Extracts, Organic Powders, Phytochemicals, Nutraceutical Products, Essential Oils, Fragrances and Flavors.&nbsp;<br><br>\r\nOur key products are all typ"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/47/94/95/result479495-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"479495\" data-companyid=\"479495\" data-companyname=\"Ambitn Lifescience\" data-recordname=\"Ambitn Lifescience\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Ambitn Lifesciences</h4>\n        <span class=\"stand\">3D85</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/47/exhibitionprofile/09/49/81/use-ai-image-apr-102c-20262c-13-04-32.png\" alt=\"Ambitn Lifesciences\" />\n            </div>\n<p>Ambit-N Lifesciences is a rapidly growing life sciences company dedicated to delivering clean-label, natural ingredient solutions for the food, beverage, nutraceutical, and personal care industries. Anchored in its core verticals of Natural Colors and Natural Preservative"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/23/80/result322380-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"322380\" data-companyid=\"322380\" data-companyname=\"Amit Hydrocolloids\" data-recordname=\"Amit Hydrocolloids\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Amit Hydrocolloids</h4>\n        <span class=\"stand\">3A08</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/47/staticpage/00/07/19/site/WW_iN_RGB_edit.png\" alt=\"Amit Hydrocolloids\" />\n            </div>\n            <br clear=\"all\">\n            <div class=\"cta\">\n                <div class=\"visit-us\">Visit us at stand <b>stand 3A08</b></div>\n                <div class=\"contact-buttons\">\n                    <a href=\"#\" class=\"button docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"322380\" dat"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/28/22/77/result282277-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"282277\" data-companyid=\"282277\" data-companyname=\"Anderson Advanced Ingredients, LLC\" data-recordname=\"Anderson Advanced Ingredients, LLC\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Anderson Advanced Ingredients</h4>\n        <span class=\"stand\">4C29</span>\n        <span class=\"country\">United States</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/aai-logo-01-comp282277.jpg\" alt=\"Anderson Advanced Ingredients\" />\n            </div>\n<p>Anderson Advanced Ingredients provides\r\nnew clean label solutions for industry-wide challenges and is an innovative\r\nfoundation to help move countless R&D projects from concept to reality. Led\r\nby the legacy products MoisturLOK\u00ae and FiberSMART\u00ae, the portfol"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/31/77/08/result317708-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"317708\" data-companyid=\"317708\" data-companyname=\"Angel Starch & Food Pvt Ltd\" data-recordname=\"Angel Starch & Food Pvt Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Angel Starch & Food Pvt Ltd</h4>\n        <span class=\"stand\">3G05</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/47/staticpage/00/07/19/site/WW_iN_RGB_edit.png\" alt=\"Angel Starch & Food Pvt Ltd\" />\n            </div>\n            <br clear=\"all\">\n            <div class=\"cta\">\n                <div class=\"visit-us\">Visit us at stand <b>stand 3G05</b></div>\n                <div class=\"contact-buttons\">\n                    <a href=\"#\" class=\"button docu-stats-event-dynamic\" data-tabl"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/24/88/67/result248867-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"248867\" data-companyid=\"248867\" data-companyname=\"Angel Yeast Co. Ltd.\" data-recordname=\"Angel Yeast Co. Ltd.\" data-client=\"true\" data-tierid=\"38\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Angel Yeast Co. Ltd.</h4>\n        <span class=\"stand\">3B34B</span>\n        <span class=\"country\">China</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/VsVMs98qtJqe8iq-comp248867.png\" alt=\"Angel Yeast Co. Ltd.\" />\n            </div>\n<p>Angel Yeast Co Ltd was found in 1986, it is a listed high-tech yeast company in China, which is specialized in the mass production of yeast and yeast derivatives. Angel Yeast possess twelve international advanced factories and eight technical center at home and abroad.<br>\r\n<br>\r\nAngel Yeast has become on"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/24/95/64/result249564-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"249564\" data-companyid=\"249564\" data-companyname=\"ANHUI JINHE INDUSTRIAL CO.,LTD.\" data-recordname=\"ANHUI JINHE INDUSTRIAL CO.,LTD.\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>ANHUI JINHE INDUSTRIAL CO.,LTD.</h4>\n        <span class=\"stand\">3B35</span>\n        <span class=\"country\">China</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/XRUrLi0ZyJYPKqo-comp249564.jpg\" alt=\"ANHUI JINHE INDUSTRIAL CO.,LTD.\" />\n            </div>\n<p>\r\n\tAnhui Jinghe Industry Co Ltd is mainly dedicated to the production and R&D of fine chemical products and basic chemical products. The company mainly produces Acesulfame-K, Maltol, Ethyl Maltol and MCP in fine chemicals. The basic chemical products mainly inclu"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/31/41/61/result314161-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"314161\" data-companyid=\"314161\" data-companyname=\"Anhui Xingzhou Pharma Co., Ltd\" data-recordname=\"Anhui Xingzhou Pharma Co., Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Anhui Xingzhou Pharma Co., Ltd</h4>\n        <span class=\"stand\">3A65</span>\n        <span class=\"country\">China</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/logo%20(1)-comp314161.jpg\" alt=\"Anhui Xingzhou Pharma Co., Ltd\" />\n            </div>\n<p>Anhui Xingzhou Pharma Co., Ltd. is a private enterprise engaged in the R&D, manufacturing, sales and export of gluconic acid products, and one of the pioneers in China's food additive industry. The company regards \"developing national industry\" as its own responsibility, "
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/gfx17/location.svg",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/svg+xml",
+    "response_body_sample": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"14\" height=\"20\" viewBox=\"0 0 14 20\">\n    <g fill=\"#242626\" fill-rule=\"evenodd\">\n        <path d=\"M6.667 17.608C5.039 15.647 2 9.342 2 6.667A4.673 4.673 0 0 1 6.667 2a4.673 4.673 0 0 1 4.667 4.667c0 2.675-3.039 8.98-4.667 10.941M6.667 0A6.667 6.667 0 0 0 0 6.667c0 3.682 4.708 13.334 6.667 13.334 1.959 0 6.667-9.652 6.667-13.334A6.667 6.667 0 0 0 6.667 0\"/>\n        <path d=\"M6.5 7.5c-.551 0-1-.45-1-1 0-.551.449-1 1-1 .551 0 1 .449 1 1 0 .55-.449 1-1 1m0-3.5a2.5 2.5 0 1 0 0 4.999 2.5 2.5 0 0 0 0-5\"/>\n    </g>\n</svg>\n"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/48/17/72/result481772-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"481772\" data-companyid=\"481772\" data-companyname=\"Anigel Manufacturing Pvt Ltd\" data-recordname=\"Anigel Manufacturing Pvt Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Anigel Manufacturing Pvt Ltd</h4>\n        <span class=\"stand\">S04</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/47/staticpage/00/07/19/site/WW_iN_RGB_edit.png\" alt=\"Anigel Manufacturing Pvt Ltd\" />\n            </div>\n            <br clear=\"all\">\n            <div class=\"cta\">\n                <div class=\"visit-us\">Visit us at stand <b>stand S04</b></div>\n                <div class=\"contact-buttons\">\n                    <a href=\"#\" class=\"button docu-stats-event-dynamic\" data-ta"
+  },
+  {
+    "url": "https://exhibitors.figlobal.com/net/company/32/75/77/result327577-609.html",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<div class=\"exhibitor\" data-component=\"Exhibitor\">\n    <div>\n        <div class=\"toggler docu-stats-event-dynamic\" data-tableid=\"303\" data-recordid=\"327577\" data-companyid=\"327577\" data-companyname=\"Ankush Speciality Ingredients Pvt Ltd\" data-recordname=\"Ankush Speciality Ingredients Pvt Ltd\" data-client=\"true\" data-tierid=\"37\" data-actionid=\"9\" style=\"margin-right:10px;\">\n        <h4>Ankush Speciality Ingredients Pvt Ltd</h4>\n        <span class=\"stand\">4A41</span>\n        <span class=\"country\">India</span>\n        </div>\n        <div class=\"additional\">\n            <div class=\"img-holder\">\n                <img src=\"https://www.ingredientsnetwork.com/47/staticpage/00/07/19/site/WW_iN_RGB_edit.png\" alt=\"Ankush Speciality Ingredients Pvt Ltd\" />\n            </div>\n            <br clear=\"all\">\n            <div class=\"cta\">\n                <div class=\"visit-us\">Visit us at stand <b>stand 4A41</b></div>\n                <div class=\"contact-buttons\">\n                    <a href=\"#\" class=\"bu"
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=17&frm=0&apvc=1&ae=g&auid=1433120828.1787690655&dt=Fi%20India%202026%20Exhibitor%20List&en=page_view&dl=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&dr=https%3A%2F%2Fexhibitors.figlobal.com%2F&scrsrc=www.googletagmanager.com&rnd=291243091.1787690658&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He68o0v9101324144za200zd9101324144xea&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tag_exp=115616985~115938465~115938468~118897920~118897930~120385422~120420414&tft=1787690657669&tfd=1017&fmt=8",
+    "method": "POST",
+    "status": 200,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier>"
+  },
+  {
+    "url": "https://polo.feathr.co/v1/accounts/5c9545f58e0fad4b82251841/integrations",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/json",
+    "response_body_sample": "{\"integrations\": [\"tradedesk\"]}"
+  },
+  {
+    "url": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<!DOCTYPE html><html><body></body></html>"
+  },
+  {
+    "url": "https://www.google.com/ccm/collect?rcb=0&frm=0&apvc=0&auid=1433120828.1787690655&dt=Fi%20India%202026%20Exhibitor%20List&tid=AW-16690379350&en=page_view&dl=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&dr=https%3A%2F%2Fexhibitors.figlobal.com%2F&scrsrc=www.googletagmanager.com&rnd=291243091.1787690658&navt=n&npa=0&gtm=45be68o0z89101324144za20gzb9101324144zd9101324144xec&gcs=G111&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938465~115938469~118897920~118897930~119367802~119367810~120385422&tft=1787690658237&tfd=1585&tids=AW-16690379350&fmt=8",
+    "method": "POST",
+    "status": 200,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier>"
+  },
+  {
+    "url": "https://www.google.com/rmkt/collect/16690379350/?random=1787690658213&cv=11&fst=1787690658213&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be68o0z89101324144za20gzb9101324144zd9101324144xec&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938465~115938469~118897920~118897930~119367802~119367810~120385422&u_w=1280&u_h=720&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&ref=https%3A%2F%2Fexhibitors.figlobal.com%2F&rcb=0&frm=0&tiba=Fi%20India%202026%20Exhibitor%20List&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1433120828.1787690655&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+    "method": "POST",
+    "status": 200,
+    "content_type": "",
+    "response_body_sample": "<failed to get text: Response.text: Protocol error (Network.getResponseBody): No data found for resource with given identifier>"
+  },
+  {
+    "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/16690379350/?random=1787690658213&cv=11&fst=1787690658213&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be68o0z89101324144za20gzb9101324144zd9101324144xec&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938465~115938469~118897920~118897930~119367802~119367810~120385422&u_w=1280&u_h=720&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&ref=https%3A%2F%2Fexhibitors.figlobal.com%2F&rcb=0&frm=0&tiba=Fi%20India%202026%20Exhibitor%20List&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1433120828.1787690655&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/javascript; charset=UTF-8",
+    "response_body_sample": "(function(){var s = {};(function(){var k=typeof Object.defineProperties==\"function\"?Object.defineProperty:function(b,d,a){if(b==Array.prototype||b==Object.prototype)return b;b[d]=a.value;return b};function l(b){b=[\"object\"==typeof globalThis&&globalThis,b,\"object\"==typeof window&&window,\"object\"==typeof self&&self,\"object\"==typeof global&&global];for(var d=0;d<b.length;++d){var a=b[d];if(a&&a.Math==Math)return a}throw Error(\"Cannot find global object\");} var p=l(this),q=typeof Symbol===\"function\"&&typeof Symbol(\"x\")===\"symbol\",r={},t={};function u(b,d,a){if(!a||b!=null){a=t[d];if(a==null)return b[d];a=b[a];return a!==void 0?a:b[d]}} function v(b,d,a){if(d)a:{var c=b.split(\".\");b=c.length===1;var e=c[0],f;!b&&e in r?f=r:f=p;for(e=0;e<c.length-1;e++){var g=c[e];if(!(g in f))break a;f=f[g]}c=c[c.length-1];a=q&&a===\"es6\"?f[c]:null;d=d(a);d!=null&&(b?k(r,c,{configurable:!0,writable:!0,value:d}):d!==a&&(t[c]===void 0&&(b=Math.random()*1E9>>>0,t[c]=q?p.Symbol(c):\"$jscp$\"+b+\"$\"+c),k(f,t[c],{co"
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/2763016887315333?v=2.9.385&r=stable&domain=exhibitors.figlobal.com&hme=1a72ec78e057d90ba48afa55a82b063b1c9b6ab7c0155009fecc72226a622ed2&ex_m=113%2C218%2C164%2C25%2C78%2C79%2C156%2C74%2C73%2C11%2C174%2C98%2C19%2C148%2C136%2C43%2C81%2C86%2C144%2C169%2C176%2C29%2C17%2C30%2C31%2C32%2C34%2C52%2C157%2C83%2C121%2C21%2C23%2C48%2C44%2C46%2C45%2C91%2C100%2C104%2C119%2C155%2C158%2C50%2C120%2C27%2C24%2C128%2C75%2C40%2C160%2C159%2C161%2C152%2C150%2C28%2C39%2C63%2C118%2C171%2C76%2C20%2C123%2C89%2C72%2C22%2C93%2C94%2C125%2C92%2C146%2C145%2C149%2C105%2C170%2C173%2C38%2C53%2C122%2C51%2C8%2C4%2C5%2C7%2C6%2C3%2C99%2C110%2C177%2C185%2C232%2C80%2C245%2C244%2C243%2C14%2C26%2C37%2C59%2C112%2C65%2C10%2C69%2C106%2C107%2C108%2C114%2C139%2C35%2C33%2C141%2C142%2C143%2C138%2C137%2C165%2C82%2C168%2C166%2C167%2C54%2C64%2C132%2C18%2C172%2C49%2C293%2C294%2C292%2C307%2C329%2C225%2C214%2C66%2C215%2C213%2C332%2C323%2C56%2C226%2C116%2C140%2C88%2C130%2C58%2C129%2C135%2C134%2C62%2C70%2C68%2C162%2C84%2C85%2C124%2C41%2C36%2C57%2C60%2C109%2C175%2C1%2C133%2C16%2C131%2C12%2C2%2C61%2C101%2C15%2C71%2C67%2C127%2C97%2C96%2C178%2C179%2C102%2C103%2C9%2C111%2C55%2C153%2C95%2C87%2C77%2C126%2C115%2C47%2C154%2C0%2C90%2C147%2C151%2C163%2C42%2C117%2C13%2C180",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "response_body_sample": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this software is subject to the Facebook Platform Policy\n* [http://developers.facebook.com/policy/]. This copyright notice shall be\n* included in all copies or substantial portions of the software.\n*\n* THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\n* FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\n* COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\n* IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\n* CONNECTION WI"
+  },
+  {
+    "url": "https://11414277.fls.doubleclick.net/activityi;src=11414277;type=fieur0;cat=fieur0;rcb=19;ord=1;num=7203364065601;npa=0;auiddc=1433120828.1787690655;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938465~115938468~118897920~118897930~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690658_BSUFyyK2jFOSlZwlI0BG2G0IQm6YImCDjQ;_dc_test=1;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F?",
+    "method": "GET",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://www.google.com/pagead/1p-user-list/16690379350/?random=1787690658213&cv=11&fst=1787688000000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be68o0z89101324144za20gzb9101324144zd9101324144xec&gcd=13t3t3t3t5l1&dma=0&tcfd=10000&tag_exp=115938465~115938469~118897920~118897930~119367802~119367810~120385422&u_w=1280&u_h=720&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&ref=https%3A%2F%2Fexhibitors.figlobal.com%2F&rcb=0&frm=0&tiba=Fi%20India%202026%20Exhibitor%20List&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1433120828.1787690655&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS-QEAQM4h3F8ex8hYDjKBPYh3enX3WxBQ_4hCz5fcqPzHVRHE4ZExVeE7YLRTXxcVpU5no2SdGxxZep8mO86rDmaCEGMbHkmfUso1e4y841q2pjj7YsQsdYfO5IPHyC-A1VO5RaaZ2buC8AowmdoAZDxABaKj_i2mxJA64Y1zbHgqp3CDTHF8h9CAOBLq9On_oJe0b9qGTAHfVV1prPUPZKrhyeklUbUVg70Y9c4slPbU3JUbMp4oaj6-4yZwXHkEEdr_ljtj0lIJlIGiar4Kat4aCVrmCE_LGGjTND6qGuY7KUskWbDSmDjOV7hoYOfqkDgqRfI5dp1za3w&random=281784178&rmt_tld=0&ipr=y",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x80 in position 10: invalid start byte>"
+  },
+  {
+    "url": "https://s734445500.t.eloqua.com/visitor/v200/svrGP?pps=3&siteid=734445500&ref2=https%3A%2F%2Fexhibitors.figlobal.com%2F&tzo=0&ms=600&optin=disabled",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x91 in position 10: invalid start byte>"
+  },
+  {
+    "url": "https://t.wowanalytics.co.uk/Tracking/TrackUrlGet/?anonymousId=17d1ea93-d07c-4d30-91b3-48fbefbb6249&clientid=7bb843de-9334-4ddc-a84b-f66e929e2824&cust1=&cust2=&cust3=&pageUrl=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&pageTitle=Fi%20India%202026%20Exhibitor%20List&referrerUrl=https%3A%2F%2Fexhibitors.figlobal.com%2F&trackingdata=&sessionId=17d1ea93-d07c-4d30-91b3-48fbefbb6249&pageType=Page&schedule=wowTracking_L&utmvalues=&callback=window.wowCallback0",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/x-javascript",
+    "response_body_sample": "window.wowCallback0({\"AnonymousId\":\"17d1ea93-d07c-4d30-91b3-48fbefbb6249\",\"Data\":\"\",\"Data2\":\"\",\"Schedule\":\"wowTracking_L\",\"SessionId\":\"17d1ea93-d07c-4d30-91b3-48fbefbb6249\",\"UtmValues\":\"\"});"
+  },
+  {
+    "url": "https://11414277.fls.doubleclick.net/activityi;dc_pre=COjButXSvJYDFSnEGAIdTvkvvg;src=11414277;type=fieur0;cat=fieur0;rcb=19;ord=1;num=7203364065601;npa=0;auiddc=1433120828.1787690655;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938465~115938468~118897920~118897930~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690658_BSUFyyK2jFOSlZwlI0BG2G0IQm6YImCDjQ;_dc_test=1;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F?",
+    "method": "GET",
+    "status": 200,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<!DOCTYPE html PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd\"><html><head><title></title></head><body style=\"background-color: transparent\"><img src=\"https://adservice.google.com/ddm/fls/z/dc_pre=COjButXSvJYDFSnEGAIdTvkvvg;src=11414277;type=fieur0;cat=fieur0;rcb=19;ord=1;num=7203364065601;npa=0;auiddc=*;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938465~115938468~118897920~118897930~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690658_BSUFyyK2jFOSlZwlI0BG2G0IQm6YImCDjQ;_dc_test=1;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F\"/></body></html>"
+  },
+  {
+    "url": "https://adservice.google.com/ddm/fls/z/dc_pre=COjButXSvJYDFSnEGAIdTvkvvg;src=11414277;type=fieur0;cat=fieur0;rcb=19;ord=1;num=7203364065601;npa=0;auiddc=*;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=2;tcfd=10000;tag_exp=115938465~115938468~118897920~118897930~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690658_BSUFyyK2jFOSlZwlI0BG2G0IQm6YImCDjQ;_dc_test=1;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x80 in position 10: invalid start byte>"
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;src=11414277;type=fieur0;cat=fieur0;rcb=19;ord=1;num=7203364065601;npa=0;auiddc=1433120828.1787690655;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tcfd=10000;tag_exp=115938465~115938468~118897920~118897930~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690658_BSUFyyK2jFOSlZwlI0BG2G0IQm6YImCDjQ;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F?",
+    "method": "POST",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://connect.facebook.net/signals/config/2472324229793231?v=2.9.385&r=stable&domain=exhibitors.figlobal.com&hme=1a72ec78e057d90ba48afa55a82b063b1c9b6ab7c0155009fecc72226a622ed2&ex_m=113%2C218%2C164%2C25%2C78%2C79%2C156%2C74%2C73%2C11%2C174%2C98%2C19%2C148%2C136%2C43%2C81%2C86%2C144%2C169%2C176%2C29%2C17%2C30%2C31%2C32%2C34%2C52%2C157%2C83%2C121%2C21%2C23%2C48%2C44%2C46%2C45%2C91%2C100%2C104%2C119%2C155%2C158%2C50%2C120%2C27%2C24%2C128%2C75%2C40%2C160%2C159%2C161%2C152%2C150%2C28%2C39%2C63%2C118%2C171%2C76%2C20%2C123%2C89%2C72%2C22%2C93%2C94%2C125%2C92%2C146%2C145%2C149%2C105%2C170%2C173%2C38%2C53%2C122%2C51%2C8%2C4%2C5%2C7%2C6%2C3%2C99%2C110%2C177%2C185%2C232%2C80%2C245%2C244%2C243%2C14%2C26%2C37%2C59%2C112%2C65%2C10%2C69%2C106%2C107%2C108%2C114%2C139%2C35%2C33%2C141%2C142%2C143%2C138%2C137%2C165%2C82%2C168%2C166%2C167%2C54%2C64%2C132%2C18%2C172%2C49%2C293%2C294%2C292%2C307%2C329%2C225%2C214%2C66%2C215%2C213%2C332%2C323%2C56%2C226%2C116%2C140%2C88%2C130%2C58%2C129%2C135%2C134%2C62%2C70%2C68%2C162%2C84%2C85%2C124%2C41%2C36%2C57%2C60%2C109%2C175%2C1%2C133%2C16%2C131%2C12%2C2%2C61%2C101%2C15%2C71%2C67%2C127%2C97%2C96%2C178%2C179%2C102%2C103%2C9%2C111%2C55%2C153%2C95%2C87%2C77%2C126%2C115%2C47%2C154%2C0%2C90%2C147%2C151%2C163%2C42%2C117%2C13%2C180%2C242%2C240%2C235%2C237%2C238%2C239%2C236%2C224%2C241%2C234%2C206%2C200%2C204%2C205%2C203%2C198%2C351%2C209%2C201%2C202%2C228%2C199%2C197%2C249%2C219%2C191%2C192%2C187%2C193%2C190%2C188%2C189%2C186%2C184%2C195%2C196%2C194%2C295%2C350%2C316%2C317%2C314%2C315%2C313%2C207%2C252%2C259%2C260%2C253%2C255%2C258%2C256%2C257%2C254%2C251%2C270%2C264%2C267%2C263%2C271%2C268%2C262%2C266%2C269%2C265%2C261%2C309%2C326",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/x-javascript; charset=utf-8",
+    "response_body_sample": "/**\n* Copyright (c) 2017-present, Facebook, Inc. All rights reserved.\n*\n* You are hereby granted a non-exclusive, worldwide, royalty-free license to use,\n* copy, modify, and distribute this software in source code or binary form for use\n* in connection with the web services and APIs provided by Facebook.\n*\n* As with any software that integrates with the Facebook platform, your use of\n* this software is subject to the Facebook Platform Policy\n* [http://developers.facebook.com/policy/]. This copyright notice shall be\n* included in all copies or substantial portions of the software.\n*\n* THE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\n* IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS\n* FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR\n* COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER\n* IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN\n* CONNECTION WI"
+  },
+  {
+    "url": "https://informaglobalexhibitions.d3.sc.omtrdc.net/b/ss/informafiglobal,informaglobalprod,/1/JS-2.23.0-LGU4/s66591509190771?AQB=1&ndh=1&pf=1&t=25%2F7%2F2026%2020%3A44%3A18%202%200&mid=16703110323643770991764884451360437312&aamlh=7&ce=UTF-8&cdp=3&pageName=Food%20Ingredients%20Global%20Online%20and%20In-Person%20Exhibitor%20List&g=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&r=https%3A%2F%2Fexhibitors.figlobal.com%2F&c.&getPreviousValue=3.0.1&getValOnce=3.0.1&apl=4.0&inList=3.0&getAndPersistValue=3.0.1&getTimeParting=6.3&.c&cc=USD&server=exhibitors.figlobal.com&v0=Unspecified&events=event23&aamb=6G1ynYcLPuiQxYZrsz_pkqfLG9yMXBpb2zX5dvJdYQJzPXImdj0y&c1=D%3Dv1&v1=D%3Dmid&c5=undefined&v5=undefined&c9=Food%20Ingredients%20%26%20Health%20Ingredients%20Europe%202024&v9=Food%20Ingredients%20%26%20Health%20Ingredients%20Europe%202024&c10=Food%20ingredients%20Europe&v10=Food%20ingredients%20Europe&c15=Direct&v15=Direct&c16=Direct&v16=Direct&v17=undefined&c18=undefined&v18=undefined&c19=Unspecified&c20=0.753&v20=0.753&c21=Food%20Ingredients%20Global%20Online%20and%20In-Person%20Exhibitor%20List&v21=Food%20Ingredients%20Global%20Online%20and%20In-Person%20Exhibitor%20List&c23=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&c28=Food%20Ingredients%20Global%20Online%20and%20In-Person%20Exhibitor%20List&c29=year%3D2026%20%7C%20month%3DAugust%20%7C%20date%3D25%20%7C%20day%3DTuesday%20%7C%20time%3D10%3A44%20PM&v29=undefined&c36=46&c37=46&v37=1&v38=year%3D2026%20%7C%20month%3DAugust%20%7C%20date%3D25%20%7C%20day%3DTuesday%20%7C%20time%3D10%3A44%20PM&c39=1280&c40=720&c41=Landscape&c43=HLN24FIE&v43=HLN24FIE&v54=First%20Visit&c71=informafiglobal&v71=informafiglobal&v75=Unspecified&s=1280x720&c=24&j=1.6&v=N&k=Y&bw=1280&bh=720&mcorgid=DD4C6A00570E3C0F7F000101%40AdobeOrg&AQE=1",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif;charset=utf-8",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x80 in position 10: invalid start byte>"
+  },
+  {
+    "url": "https://bat.bing.com/action/0?ti=151003778&tm=gtm002&Ver=2&mid=b0dde52a-7be6-4135-a6eb-d3efee53cfc9&bo=2&sid=bcf3ba00a0c511f19b9c0d6a3bf0e0ed&vid=bcf3d8f0a0c511f1b4dae900dd95cb5b&vids=0&msclkid=N&gtm_tag_source=1&pi=0&lg=en-US&sw=1280&sh=720&sc=24&nwd=1&tl=Fi%20India%202026%20Exhibitor%20List&p=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&r=https%3A%2F%2Fexhibitors.figlobal.com%2F&lt=753&evt=pageLoad&sv=2&asc=G&cdb=AQAS&rn=764395",
+    "method": "GET",
+    "status": 204,
+    "content_type": "",
+    "response_body_sample": ""
+  },
+  {
+    "url": "https://ad.doubleclick.net/activity;dc_pre=CKqNutXSvJYDFVxOCQkdr2gQsA;src=11414277;type=fieur0;cat=fieur0;rcb=19;ord=1;num=7203364065601;npa=0;auiddc=1433120828.1787690655;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tcfd=10000;tag_exp=115938465~115938468~118897920~118897930~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690658_BSUFyyK2jFOSlZwlI0BG2G0IQm6YImCDjQ;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F?",
+    "method": "GET",
+    "status": 302,
+    "content_type": "text/html; charset=UTF-8",
+    "response_body_sample": "<failed to get text: Response.text: Response body is unavailable for redirect responses>"
+  },
+  {
+    "url": "https://www.google.com/gmp/conversion/_dc_unique_id=7764853479533710391;_dc_ptd=ChEI8Pq01AYQy62f0uiim6nlARIrAGS4-nid87GrXCWgCz63fe0r9D4TlpUIGmU6fyx8i1ZfUROD_7Oe3XJ3DQ;_dc_time=1787690658;cid=CAQS-QEAQM4h3IMz9aJqI7HKdR9_a1ccO5EIkERrDPvxph-sWAYuQIQ4dFv09TkXYJlUEyWEDgeALqalLKxJNOamWi0uZXNMVwDH9ZXUnOC_UcHZB1Kwk5xL2jEIrfOGb3YApT97LKiZODBzt-dgDrK4gI_s6Y6XjH0E5u1xHYaaFi0QAyX5_eC5Xo9rexqa3D9z0Wxd1X2J_sRyoXAJ3ypUQi7pbOTibtJ0xb6siQXq1Np1EX3pgE9Aqlcc2Xt67ClEqkyyWvJ5mKjoghRM58BVDD0TKRmIIw0QPFx4G264a1DWemPTdrMB0X1aEw_orWU6rz6GcjvuyGfRf1w;eps=AHas8cAc4E00UabzK64voQTVHdTG5lDjfkAlGn-jC83W9-rmjhPf6axpZwT1LLOOmVrtx_Asxbk711HAnmWVwIfk9YX9L4rBn3y8YMhoJTvAbnw42w;dc_pre=CKqNutXSvJYDFVxOCQkdr2gQsA;src=11414277;type=fieur0;cat=fieur0;rcb=19;ord=1;num=7203364065601;npa=0;auiddc=1433120828.1787690655;uaa=x86;uab=64;uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6;uamb=0;uam=;uap=Linux;uapv=;uaw=0;pscdl=noapi;frm=0;_tu=KJA;gtm=45fe68o0v9181806911z89101324144za20gzb9101324144zd9101324144xea;gcs=G111;gcd=13t3t3t3t5l1;dma=0;dc_fmt=3;tcfd=10000;tag_exp=115938465~115938468~118897920~118897930~119367802~119367810~120213116~120385423;epver=2;dc_random=1787690658_BSUFyyK2jFOSlZwlI0BG2G0IQm6YImCDjQ;~oref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F?",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x80 in position 10: invalid start byte>"
+  },
+  {
+    "url": "https://px.ads.linkedin.com/collect?v=2&fmt=js&pid=3788929%2C8390825&time=1787690658892&li_adsId=2a6789c7-83cd-45b6-84e4-e3dc65e02e84&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&tm=gtmv2",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/javascript",
+    "response_body_sample": ""
+  },
+  {
+    "url": "https://px.ads.linkedin.com/attribution_trigger?pid=3788929%2C8390825&time=1787690658892&url=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&tm=gtmv2",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/json",
+    "response_body_sample": "{}"
+  },
+  {
+    "url": "https://s734445500.t.eloqua.com/visitor/v200/svrGP?pps=3&siteid=734445500&ref=https%3A%2F%2Fexhibitors.figlobal.com%2Ffii26%2F&ref2=https%3A%2F%2Fexhibitors.figlobal.com%2F&tzo=0&ms=600&optin=disabled",
+    "method": "GET",
+    "status": 200,
+    "content_type": "image/gif",
+    "response_body_sample": "<failed to get text: 'utf-8' codec can't decode byte 0x91 in position 10: invalid start byte>"
+  },
+  {
+    "url": "https://capi-automation.s3.us-east-2.amazonaws.com/public/client_js/capiParamBuilder/clientParamBuilder.bundle.js",
+    "method": "GET",
+    "status": 200,
+    "content_type": "application/javascript",
+    "response_body_sample": "/*!\n * Copyright (c) Meta Platforms, Inc. and affiliates.\n * All rights reserved.\n *\n * This source code is licensed under the license found in the LICENSE file\n * in the root directory of this source tree:\n * https://github.com/facebook/capi-param-builder/blob/main/LICENSE\n */\n!function(t,r){\"object\"==typeof exports&&\"object\"==typeof module?module.exports=r():\"function\"==typeof define&&define.amd?define([],r):\"object\"==typeof exports?exports.clientParamBuilder=r():t.clientParamBuilder=r()}(self,(()=>(()=>{\"use strict\";var t={7078:(t,r,n)=>{var e=n(7481);t.exports=e},7888:(t,r,n)=>{n(7632),n(6206);var e=n(7675);t.exports=e.Array.from},8327:(t,r,n)=>{var e=n(7078);t.exports=e},182:(t,r,n)=>{var e=n(2073),o=n(4003),a=TypeError;t.exports=function(t){if(e(t))return t;throw a(o(t)+\" is not a function\")}},8934:(t,r,n)=>{var e=n(2073),o=String,a=TypeError;t.exports=function(t){if(\"object\"==typeof t||e(t))return t;throw a(\"Can't set \"+o(t)+\" as a prototype\")}},8347:(t,r,n)=>{var e=n(5774),o=St"
+  }
+]
